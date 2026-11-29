@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T17:31:31.385Z",
+  "generatedAt": "2026-11-29T17:49:08.871Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-05-28",
-    "to": "2027-05-28"
+    "from": "2026-05-29",
+    "to": "2027-05-29"
   },
   "bodies": [
     {
@@ -7029,6 +7029,18 @@
   ],
   "news": [
     {
+      "title": "Few interested in city fiber — just 22 homes sign up for service",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-11-28",
+      "url": "https://padailypost.com/2026/11/28/few-interested-in-city-fiber-just-22-homes-sign-up-for-service/",
+      "topics": [
+        "Climate & Utilities",
+        "Arts & Culture",
+        "Downtown & Business"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto’s city-owned fiber business has spent $6.3 million and signed up 22 active customers, Utilities Director Alan Kurotori said in"
+    },
+    {
       "title": "Opinion: There are ways to increase affordable housing here",
       "source": "Palo Alto Online",
       "date": "2026-11-27",
@@ -7060,17 +7072,6 @@
         "Crime, Policing, and Public Safety"
       ],
       "summary": "A man suspected in several burglaries in Palo Alto, San Jose and Los Altos was arrested by police in Stockton. In July and August 2025, seven homes were burglarized and [...]"
-    },
-    {
-      "title": "Stanford Shopping Center sues to evict celebrity chef Jose Andres’ restaurant",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-11-22",
-      "url": "https://padailypost.com/2026/11/21/stanford-shopping-center-sues-to-evict-celebrity-chef-jose-andres-restaurant/",
-      "topics": [
-        "Housing",
-        "Arts & Culture"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Stanford Shopping Center is trying to evict celebrity chef Jose Andres for allegedly not paying rent. Simon Property Group filed a lawsu"
     },
     {
       "title": "NASA eyes Moffett Field as site for massive data center",
