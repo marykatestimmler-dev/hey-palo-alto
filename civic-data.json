@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T17:49:08.871Z",
+  "generatedAt": "2026-11-30T22:31:17.584Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-05-29",
-    "to": "2027-05-29"
+    "from": "2026-05-30",
+    "to": "2027-05-30"
   },
   "bodies": [
     {
@@ -6356,7 +6356,7 @@
       "title": "Council Appointed Officer Committee Special Meeting ",
       "date": "2026-11-30",
       "startTime": "16:00",
-      "videoId": null,
+      "videoId": "RXGAjyTnt7U",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20798",
       "items": [
         {
@@ -6378,7 +6378,7 @@
       "title": "City Council Special Meeting ",
       "date": "2026-11-30",
       "startTime": "17:30",
-      "videoId": null,
+      "videoId": "TEF3EnLEbqc",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20771",
       "items": [
         {
@@ -6525,7 +6525,7 @@
       "title": "Finance Committee Regular Meeting",
       "date": "2026-12-01",
       "startTime": "16:00",
-      "videoId": null,
+      "videoId": "MQhzbUFHhk4",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=18646",
       "items": [
         {
@@ -6575,7 +6575,7 @@
       "title": " Utilities Advisory Commission Regular Meeting",
       "date": "2026-12-02",
       "startTime": "18:00",
-      "videoId": null,
+      "videoId": "SR2bhByFdhM",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=19080",
       "items": [
         {
@@ -6643,7 +6643,7 @@
       "title": "Architectural Review Board",
       "date": "2026-12-03",
       "startTime": "08:30",
-      "videoId": null,
+      "videoId": "COsxjP5Fz5w",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20270",
       "items": [
         {
@@ -6713,7 +6713,7 @@
       "title": "Human Relations Commission Special Meeting ",
       "date": "2026-12-03",
       "startTime": "18:00",
-      "videoId": null,
+      "videoId": "6JP7xmWEIUk",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20867",
       "items": [
         {
@@ -7029,6 +7029,16 @@
   ],
   "news": [
     {
+      "title": "Data Centers are OK here, if …",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-11-30",
+      "url": "https://padailypost.com/2026/11/30/data-centers-are-ok-here-if/",
+      "topics": [
+        "Arts & Culture"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer While leaders in San Mateo County and San Jose have banned new data centers, Palo Alto city officials are welcoming them as long as [..."
+    },
+    {
       "title": "Few interested in city fiber — just 22 homes sign up for service",
       "source": "Palo Alto Daily Post",
       "date": "2026-11-28",
@@ -7062,16 +7072,6 @@
         "Budget & Taxes"
       ],
       "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council has inked deals to buy two houses in the Ventura neighborhood for $4.7 million. City Chief Financial Officer Laur"
-    },
-    {
-      "title": "Man suspected in several burglaries is arrested",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-11-24",
-      "url": "https://padailypost.com/2026/11/24/43817/",
-      "topics": [
-        "Crime, Policing, and Public Safety"
-      ],
-      "summary": "A man suspected in several burglaries in Palo Alto, San Jose and Los Altos was arrested by police in Stockton. In July and August 2025, seven homes were burglarized and [...]"
     },
     {
       "title": "NASA eyes Moffett Field as site for massive data center",
@@ -7197,16 +7197,6 @@
         "Parks & Open Space"
       ],
       "summary": "Stanford Research Park, which sits on land owned by Stanford University, celebrated its 75-year anniversary in a two-day celebration on Oct. 21 and 22. The festivities commemorated"
-    },
-    {
-      "title": "After 98 years in Menlo Park, Cook’s Seafood abruptly shutters both locations",
-      "source": "Palo Alto Online",
-      "date": "2026-10-29",
-      "url": "https://www.paloaltoonline.com/menlo-park/2026/10/29/after-98-years-in-menlo-park-cooks-seafood-abruptly-shutters-both-locations/",
-      "topics": [
-        "Parks & Open Space"
-      ],
-      "summary": "Employees were notified via text message around 3 a.m., according to employees. The post After 98 years in Menlo Park, Cook’s Seafood abruptly shutters both locations appeared firs"
     },
     {
       "title": "Revised project would bring 269 housing units to Palo Verde",
