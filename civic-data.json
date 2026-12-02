@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T22:31:17.584Z",
+  "generatedAt": "2026-12-02T06:53:37.038Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-05-30",
-    "to": "2027-05-30"
+    "from": "2026-06-02",
+    "to": "2027-06-02"
   },
   "bodies": [
     {
@@ -109,187 +109,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 2838,
-      "body": "City Council",
-      "bodySlug": "city-council",
-      "bodyEmail": "city.council@PaloAlto.gov",
-      "title": "City Council Regular Meeting",
-      "date": "2026-06-01",
-      "startTime": "17:30",
-      "videoId": "Cczy-CGO8IE",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=18727",
-      "items": [
-        {
-          "num": "1",
-          "title": "Proclamation Honoring June 2026 as LGBTQIA+ Pride Month Late Packet Report added",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "5:30 PM",
-          "elapsedSec": 0
-        },
-        {
-          "num": "2",
-          "title": "Study Session on Flock Automated License Plate Recognition Technology; CEQA status – categorically exempt. Public Comment, Staff Presentation",
-          "topics": [
-            "Crime, Policing, and Public Safety"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "3",
-          "title": "Approval of Minutes from May 11 and May 18, 2026 Meeting",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "4",
-          "title": "Recommendation from Policy and Services Committee to City Council to Indefinitely Defer Both Expansion of the Rental Registry Program to Properties with Two or Fewer Units and Further Consideration of a Possible Rent Stabilization Ordinance. CEQA: Exempt pursuant to CEQA Guidelines Section 15061(b)(3). Consent Questions, Public Comment",
-          "topics": [
-            "Housing"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "5",
-          "title": "Approval of and Authorization to execute Purchase Orders with Jensen Precast and Oldcastle Infrastructure for the Purchase of Electric Utility Underground Boxes Not to Exceed $800,000 per year, for a Total Aggregate Not-to-Exceed Amount of $4,000,000 for Five Years; CEQA Status – Not a Project.",
-          "topics": [
-            "Climate & Utilities",
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "6",
-          "title": "Approval of Purchase Order C27197327 with Carahsoft Technology Corporation to Procure DocuSign eSignature Software, Utilizing OMNIA cooperative contract no. R240303 for a One-Year Term for a Total Not-To-Exceed Amount of $145,180; CEQA Status - Not a Project",
-          "topics": [
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "7",
-          "title": "Approval of an Extension to Building Permit 18000-00536 for 429 University Ave; CEQA status – Mitigated Negative Declaration (ENV20718).",
-          "topics": [
-            "Downtown & Business"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "8",
-          "title": "Approval of Professional Services Contracts with Concourse Tech Inc., Contract No. C26195689, and Prospect Silicon Valley, Contract No. C26195690, to Support Commercial Efficiency and Electrification Programs for a Term of Three (3) Years for a Total Combined Not to Exceed Amount of $898,500; CEQA Status – Not a Project",
-          "topics": [
-            "Budget & Taxes",
-            "Downtown & Business"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "9",
-          "title": "Approval of Professional Services Contract Number C27197243 with Euna Solutions, Utilizing a TIPS Cooperative Contract, to Modernize the City’s Budget Development and Publishing Software for a Five-Year Term, with Two One-Year Optional Extensions for a Total Not-to-Exceed Amount of $1,322,230. CEQA Status - Not a project.",
-          "topics": [
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "10",
-          "title": "Approve Amendment No. 1 to Contract C21180768 with Public Safety Innovation, Inc. to Extend Term by One Year and Update the Schedule of Rates at No Additional Not-to-Exceed Financial Authority; CEQA Status - Not a project",
-          "topics": [
-            "Climate & Utilities",
-            "Crime, Policing, and Public Safety",
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "11",
-          "title": "Approval of Contract Amendment No. 3 to Contract Number C20176367 with LAZ Karp Associates, LLC to Increase the Compensation by $713,311 for a revised total not-to-exceed $3,035,596 and Extend the Term by 18 Months for the Parking Enforcement Program for Residential Preferential Parking Districts; CEQA Status - Not a Project.",
-          "topics": [
-            "Housing",
-            "Transportation",
-            "Parks & Open Space",
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "12",
-          "title": "Approval of Amendment No. 1 to 14 Professional Services Contracts for GIS On-Call Services: C26193271A with Lynx Technologies Inc, C26193271B with Seven Tablets Inc, C26193271C with iSpatial Techno Solutions Inc, C26193271D with Geodesy, C26193271E with UDC, C26193271F with NV5 Geospatial Inc, C26193271G with SSP Innovations, C26193271H with Timmons Group, C26193271I with Infojini Inc, C26193271J with Sybyte Technologies Inc, C26193271K with 360S2G, C26193271L with Enterprise Maps, C26193271M with Farallon Geographics, C26193271N with Arini Geographics, to increase the Not-to-Exceed Compensation by $2,000,000 and Extend the Term for One Year; CEQA Status – Not a Project.",
-          "topics": [
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "13",
-          "title": "Approval of Contract Change Order No. 2 in the Amount of $1,000,000 to Contract No. C23186274 with Monterey Mechanical Company for On-Call Emergency and Critical Construction Services at the Regional Water Quality Control Plant, for a Revised Not-To-Exceed Amount of $4,000,000, and Approval of Contract Amendment No. 1 to Contract No. S24190553 with Carollo Engineers Inc. for On-call Engineering Services at the Regional Water Quality Control Plant to Increase Compensation by $995,000 for a Revised Total Not-to-Exceed Amount of $1,250,000, and to Extend the Contract Term Through December 31, 2028; CEQA Status – Exempt Under CEQA Guidelines Section 15301",
-          "topics": [
-            "Climate & Utilities",
-            "Crime, Policing, and Public Safety",
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "14",
-          "title": "Adoption of a Resolution Amending Utilities Rules and Regulations Numbers 02 (Definitions and Abbreviations), 03 (Description of Utility Services), 04 (Application for Service), 05 (Service Contracts), 09 (Disconnection, Termination and Restoration of Service), 10 (Meter Reading), 11 (Billing, Adjustments and Payment of Bills), 18 (Utility Service and Facilities on Customer Premises, 20 (Special Electric Utility Regulations), 21 (Special Water Utility Regulations), 22 (Special Gas Utility Regulations), 23 (Special Wastewater Utility Regulations), and Utility Rate Schedule C-4 (Residential Rate Assistance Program), and Repealing Rule 15 (Metering Equipment); CEQA Status – Not a Project",
-          "topics": [
-            "Housing",
-            "Climate & Utilities",
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:20 PM",
-          "elapsedSec": 6600
-        },
-        {
-          "num": "15",
-          "title": "Adoption of the Community Development Block Grant (CDBG) Fiscal Year (FY) 2026-2027 Annual Action Plan; and Approving Use of CDBG Funds for FY 2026-2027 as Recommended by the Human Relations Commission. CEQA Status: Exempt under CEQA Guidelines Section 15378(b)(4). Staff Presentation",
-          "topics": [
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "16",
-          "title": "Outdoor Activation Standards, Pre-Approved Parklet Plans and Public Space Design Concept for the Car-Free Portion of California Avenue; and FIRST READ: Adopt an Ordinance Amending the Sign Code to Streamline Permitting of Signs in Conjunction with a Parklet; CEQA Status - Exempt pursuant to CEQA Guidelines Section 15303.Public Comment, Staff Presentation",
-          "topics": [
-            "Transportation",
-            "Parks & Open Space",
-            "Downtown & Business"
-          ],
-          "schedTime": "8:20 PM",
-          "elapsedSec": 10200
-        },
-        {
-          "num": "17",
-          "title": "Receive Update and Provide Direction to Staff on the Implementation of Senate Bill 79 (SB 79) and the Work Related to the Downtown Housing Plan. Adoption of Two Temporary Ordinances Implementing SB 79, Adopting a Transit Oriented Development Combining District, Excluding Certain Sites from Government Code Section 65912.157, and Authorizing the Planning and Development Services Director to Make Corresponding Updates to the Zone Map. CEQA Status: Exempt Under Government Code section 65912.161(c)(2). At-Places Supplemental Report added, Public Comment, Staff Presentation",
-          "topics": [
-            "Housing",
-            "Transportation",
-            "Downtown & Business"
-          ],
-          "schedTime": "9:20 PM",
-          "elapsedSec": 13800
-        }
-      ]
-    },
     {
       "id": 2815,
       "body": "Finance Committee",
@@ -6447,7 +6266,7 @@
         },
         {
           "num": "8",
-          "title": "Adoption of a Resolution Prohibiting the Use of City-Owned or Controlled Real Property, Including Parking Lots, Vacant Lots, and Garages, for Civil Immigration Enforcement Staging Areas, Processing Locations, or Operation Bases. CEQA Status – Not a Project.",
+          "title": "Adoption of a Resolution Prohibiting the Use of City-Owned or Controlled Real Property, Including Parking Lots, Vacant Lots, and Garages, for Civil Immigration Enforcement Staging Areas, Processing Locations, or Operation Bases. CEQA Status – Not a Project. Public Comment",
           "topics": [
             "Transportation",
             "Parks & Open Space"
@@ -6467,7 +6286,7 @@
         },
         {
           "num": "10",
-          "title": "FIRST READING: Adopt an Ordinance Creating an Entertainment Zone on a Portion of Ramona Street and Direction for a Pilot Period of up to Three Activations as Recommended by the Economic Development Ad Hoc Committee; CEQA status – Categorically Exempt.",
+          "title": "FIRST READING: Adopt an Ordinance Creating an Entertainment Zone on a Portion of Ramona Street and Direction for a Pilot Period of up to Three Activations as Recommended by the Economic Development Ad Hoc Committee; CEQA status – Categorically Exempt. Public Comment",
           "topics": [
             "Transportation",
             "Parks & Open Space",
@@ -6487,7 +6306,7 @@
         },
         {
           "num": "12",
-          "title": "SECOND READING: Ordinance of the Council of the City of Palo Alto Repealing and Replacing Section 18.40.140 (Stream Corridor Protection and Review) of the Palo Alto Municipal Code (FIRST READING: October 26, 2026; PASSED: 7-0)",
+          "title": "SECOND READING: Ordinance of the Council of the City of Palo Alto Repealing and Replacing Section 18.40.140 (Stream Corridor Protection and Review) of the Palo Alto Municipal Code (FIRST READING: October 26, 2026; PASSED: 7-0) Supplemental Report Added, Public Comment",
           "topics": [
             "Other"
           ],
@@ -6496,7 +6315,7 @@
         },
         {
           "num": "13",
-          "title": "PUBLIC HEARING/QUASI-JUDICIAL. 450 Lytton Avenue [26PLN-00016] Request for Approval of a Streamlined Housing Development Review Application for a Six-Story, Approximately 76,560 Square-Foot, 100% Affordable Multifamily Project with 72 Residential Dwelling Units on City-Owned Surface Parking Lot (Lot T) and Approval of Predevelopment and $5.5 million Construction Loan Agreement and Ground Lease Option Agreement and Corresponding Budget Amendments. CEQA Status: Exempt Pursuant to Assembly Bill 130 (Public Resources Code Section 21080.66). Zoning District: PF (Public Facilities)",
+          "title": "PUBLIC HEARING/QUASI-JUDICIAL. 450 Lytton Avenue [26PLN-00016] Request for Approval of a Streamlined Housing Development Review Application for a Six-Story, Approximately 76,560 Square-Foot, 100% Affordable Multifamily Project with 72 Residential Dwelling Units on City-Owned Surface Parking Lot (Lot T) and Approval of Predevelopment and $5.5 million Construction Loan Agreement and Ground Lease Option Agreement and Corresponding Budget Amendments. CEQA Status: Exempt Pursuant to Assembly Bill 130 (Public Resources Code Section 21080.66). Zoning District: PF (Public Facilities) Staff Presentation, Applicant Presentation, Public Comment",
           "topics": [
             "Housing",
             "Transportation",
@@ -6530,7 +6349,7 @@
       "items": [
         {
           "num": "1A",
-          "title": "Discussion and Recommendation to the City Council to Accept the Macias Gini & O'Connell's Audit of the City of Palo Alto's Financial Statements as of June 30, 2026",
+          "title": "Discussion and Recommendation to the City Council to Accept the Macias Gini & O'Connell's Audit of the City of Palo Alto's Financial Statements as of June 30, 2026 Staff Presentation",
           "topics": [
             "Budget & Taxes"
           ],
@@ -6539,7 +6358,7 @@
         },
         {
           "num": "1B",
-          "title": "Approval of the FY 2026 Annual Comprehensive Financial Report (ACFR), FY 2026 Year-End Budget Adjustments in Various Funds, and FY 2027 Budget Adjustment in the Capital Improvement Fund; CEQA Status – Not a Project Late Packet Report Added",
+          "title": "Approval of the FY 2026 Annual Comprehensive Financial Report (ACFR), FY 2026 Year-End Budget Adjustments in Various Funds, and FY 2027 Budget Adjustment in the Capital Improvement Fund; CEQA Status – Not a Project Late Packet Report Added, Staff Presentation",
           "topics": [
             "Budget & Taxes"
           ],
@@ -6548,7 +6367,7 @@
         },
         {
           "num": "2",
-          "title": "Review and Recommend the City Council Accept the FY 2028-2037 Long Range Financial Forecast (LRFF) and FY 2028 Annual Budget Development Guidelines. CEQA Status – Not a Project Late Packet Report Added",
+          "title": "Review and Recommend the City Council Accept the FY 2028-2037 Long Range Financial Forecast (LRFF) and FY 2028 Annual Budget Development Guidelines. CEQA Status – Not a Project Late Packet Report Added, Staff Presentation",
           "topics": [
             "Budget & Taxes"
           ],
@@ -6572,68 +6391,12 @@
       "body": "Utilities Advisory Commission",
       "bodySlug": "utilities-advisory-commission",
       "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": " Utilities Advisory Commission Regular Meeting",
+      "title": " Utilities Advisory Commission Regular Meeting - CANCELED",
       "date": "2026-12-02",
       "startTime": "18:00",
       "videoId": "SR2bhByFdhM",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=19080",
-      "items": [
-        {
-          "num": "1",
-          "title": "Approval of the Minutes of the Utilities Advisory Commission Meeting Held on November 4, 2026",
-          "topics": [
-            "Climate & Utilities"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "2",
-          "title": "Palo Alto Fiber Enterprise Business Plan Framework and Fiber Performance Metrics (DISCUSSION: 6:30PM – 7:30PM)",
-          "topics": [
-            "Downtown & Business"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "3",
-          "title": "Draft 2027 Utilities Legislative Policy Guidelines and Update on 2026 State and Federal Legislative and Regulatory Activity (ACTION: 7:30PM – 8:00PM)",
-          "topics": [
-            "Climate & Utilities"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "4",
-          "title": "Review of Preliminary Fiscal Year 2028-2032 Capital Improvement Project for the Utilities Department and Regional Water Quality Control Plant (DISCUSSION: 8:00PM – 8:45PM)",
-          "topics": [
-            "Climate & Utilities",
-            "Arts & Culture"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "A",
-          "title": "Informational Report on the Annual Review of the City’s Renewable Procurement Plan, Renewable Portfolio Standard Compliance, and Carbon Neutral Electric Supplies for 2025",
-          "topics": [
-            "Climate & Utilities"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "B",
-          "title": "Public Comments",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
+      "agendaUrl": null,
+      "items": []
     },
     {
       "id": 3067,
@@ -7029,6 +6792,53 @@
   ],
   "news": [
     {
+      "title": "In stunning 180, Menlo Park Council OKs settlement agreement for Sunset Towers project",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-02",
+      "url": "https://padailypost.com/2026/12/01/in-stunning-180-menlo-park-council-oks-settlement-agreement-for-sunset-towers-project/",
+      "topics": [
+        "Parks & Open Space"
+      ],
+      "summary": "The Menlo Park City Council tonight (Dec. 1) approved a settlement agreement with developer Oisin Heneghan after he sued the city for denying a ministerial review of his 39-story t"
+    },
+    {
+      "title": "City leaders greenlight all-affordable housing project on downtown parking lot",
+      "source": "Palo Alto Online",
+      "date": "2026-12-01",
+      "url": "https://www.paloaltoonline.com/housing/2026/12/01/city-leaders-greenlight-all-affordable-housing-project-on-downtown-parking-lot/",
+      "topics": [
+        "Housing",
+        "Transportation",
+        "Parks & Open Space",
+        "Downtown & Business"
+      ],
+      "summary": "Palo Alto leaders unanimously approved a fully affordable housing project on Monday night that would allow 72 housing units to rise from the downtown parking lot at the corner of L"
+    },
+    {
+      "title": "Plans for downtown lot into housing move forward",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-01",
+      "url": "https://padailypost.com/2026/11/30/plans-for-downtown-lot-into-housing-move-forward/",
+      "topics": [
+        "Housing",
+        "Transportation",
+        "Parks & Open Space",
+        "Arts & Culture",
+        "Downtown & Business"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted tonight (Nov. 30) to lease a downtown parking lot and pay $5.5 million so a developer can build public [..."
+    },
+    {
+      "title": "Palo Alto bans ICE from using city property",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-01",
+      "url": "https://padailypost.com/2026/11/30/palo-alto-bans-ice-from-using-city-property/",
+      "topics": [
+        "Arts & Culture"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted tonight (Nov. 30) to ban ICE from using city property for immigration enforcement amid an increase in local"
+    },
+    {
       "title": "Data Centers are OK here, if …",
       "source": "Palo Alto Daily Post",
       "date": "2026-11-30",
@@ -7037,18 +6847,6 @@
         "Arts & Culture"
       ],
       "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer While leaders in San Mateo County and San Jose have banned new data centers, Palo Alto city officials are welcoming them as long as [..."
-    },
-    {
-      "title": "Few interested in city fiber — just 22 homes sign up for service",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-11-28",
-      "url": "https://padailypost.com/2026/11/28/few-interested-in-city-fiber-just-22-homes-sign-up-for-service/",
-      "topics": [
-        "Climate & Utilities",
-        "Arts & Culture",
-        "Downtown & Business"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto’s city-owned fiber business has spent $6.3 million and signed up 22 active customers, Utilities Director Alan Kurotori said in"
     },
     {
       "title": "Opinion: There are ways to increase affordable housing here",
@@ -7061,17 +6859,6 @@
         "Budget & Taxes"
       ],
       "summary": "Most residents support increasing the supply of affordable housing to low- and moderate-income residents. But finding funding and sites has proved challenging. Here are four ways t"
-    },
-    {
-      "title": "City buys two homes along the tracks",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-11-27",
-      "url": "https://padailypost.com/2026/11/27/city-buys-two-homes-along-the-tracks/",
-      "topics": [
-        "Arts & Culture",
-        "Budget & Taxes"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council has inked deals to buy two houses in the Ventura neighborhood for $4.7 million. City Chief Financial Officer Laur"
     },
     {
       "title": "NASA eyes Moffett Field as site for massive data center",
@@ -7217,16 +7004,6 @@
         "Parks & Open Space"
       ],
       "summary": "Menlo Park Mayor Betsy Nash is still hoping state Attorney General Rob Bonta will visit the site of a controversial high-rise project. She extended a second invitation to visit 80 "
-    },
-    {
-      "title": "Menlo Park looks to outside law firm to defend against high-rise developer’s lawsuit",
-      "source": "Palo Alto Online",
-      "date": "2026-10-19",
-      "url": "https://www.paloaltoonline.com/menlo-park/2026/10/19/menlo-park-looks-to-outside-law-firm-to-defend-against-high-rise-developers-lawsuit/",
-      "topics": [
-        "Parks & Open Space"
-      ],
-      "summary": "The Menlo Park City Council voted to approve an outside law firm on Oct. 13 to assist the City Attorney’s Office in its legal dispute with the developers of a high-rise project at "
     },
     {
       "title": "What does it cost to run for local public office?",
