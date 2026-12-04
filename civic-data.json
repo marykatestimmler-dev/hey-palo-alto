@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T11:33:49.946Z",
+  "generatedAt": "2026-12-04T17:56:53.546Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-03",
-    "to": "2027-06-03"
+    "from": "2026-06-04",
+    "to": "2027-06-04"
   },
   "bodies": [
     {
@@ -109,188 +109,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 3093,
-      "body": "Economic Development Committee",
-      "bodySlug": "economic-development-committee",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Economic Development Committee Special Meeting ",
-      "date": "2026-06-03",
-      "startTime": "17:30",
-      "videoId": "gKwBLwwm8S0",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20451",
-      "items": [
-        {
-          "num": "1",
-          "title": "Recommendation to the City Council on an Ordinance to Amend Various Sections of Title 16 (Building Regulations) and Title 18 (Zoning) of the Palo Alto Municipal Code to Implement Retail Vitality Policies in the Comprehensive Plan, including changes to the Zoning Map for parcels zoned CN(GF). CEQA Status: The Ordinance is Consistent with and Represents Implementation of Adopted Policies in the Comprehensive Plan, for Which an Environmental Impact Report (Comprehensive Plan EIR) was Certified on February 5, 2016 Staff Presentation",
-          "topics": [
-            "Downtown & Business"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "2",
-          "title": "Recommendation to the City Council on an Ordinance to Amend Palo Alto Municipal Code Title 18 (Zoning) Section 18.18.120 (Noncomplying Uses and Facilities) to Allow Existing Floor Area to be Replaced in New Buildings Without Increasing the Degree of Existing Non-Compliance. CEQA Status: Exempt from CEQA per Section 15061(b)(3) (Common Sense) Late Packet Report Added, Staff Presentation, Applicant Presentation",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "3",
-          "title": "Economic Development Activity Report June 2026 Staff Presentation",
-          "topics": [
-            "Downtown & Business"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
-    },
-    {
-      "id": 3103,
-      "body": "Utilities Advisory Commission",
-      "bodySlug": "utilities-advisory-commission",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Utilities Advisory Commission Regular Meeting",
-      "date": "2026-06-03",
-      "startTime": "18:00",
-      "videoId": null,
-      "agendaUrl": null,
-      "items": []
-    },
-    {
-      "id": 2884,
-      "body": "Utilities Advisory Commission",
-      "bodySlug": "utilities-advisory-commission",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": " Utilities Advisory Commission Special Meeting",
-      "date": "2026-06-03",
-      "startTime": "18:45",
-      "videoId": "JUVOwzHI4cw",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=19038",
-      "items": [
-        {
-          "num": "1",
-          "title": "Approval of the Minutes of the Utilities Advisory Commission Meeting Held on May 6, 2026. Late Packet Report Added",
-          "topics": [
-            "Climate & Utilities"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "2",
-          "title": "Special Presentation and Discussion on partnering norms between staff and Commissioners for maximum effectiveness. CEQA – Not a Project (DISCUSSION: 7:30PM – 8:15PM) Staff Presentation",
-          "topics": [
-            "Arts & Culture"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "3",
-          "title": "Review and Recommend Utilities Advisory Commission FY 2026-2027 Work Plan for City Council Approval (ACTION: 8:15PM – 9:15PM) Supplemental Report Added",
-          "topics": [
-            "Climate & Utilities"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "A",
-          "title": "12 Month Rolling Calendar",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "B",
-          "title": "Public Comments",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "C",
-          "title": "Informational Update on Enrolling Customers in the Voluntary Residential Electric Utility Time-of-Use (E1-TOU) Rate",
-          "topics": [
-            "Housing",
-            "Climate & Utilities"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
-    },
-    {
-      "id": 2950,
-      "body": "Architectural Review Board",
-      "bodySlug": "architectural-review-board",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Architectural Review Board Regular Meeting",
-      "date": "2026-06-04",
-      "startTime": "08:30",
-      "videoId": "ZtGUE1Lgvbk",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=19485",
-      "items": [
-        {
-          "num": "1",
-          "title": "Director's Report, Meeting Schedule, and Upcoming Agenda Items",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "2",
-          "title": "PUBLIC HEARING / QUASI-JUDICIAL. 375 Hamilton Avenue [26PLN-00050]: Request for Recommendation on a Major Architectural Review Application for Construction of a New Six-Story Parking Garage with 266 Parking Spaces Replacing Existing Parking Lot D. CEQA Status: An Addendum to the Previously Certified Downtown Parking Garage Environmental Impact Report (SCH# 2017052040) Has Been Prepared. Zoning District: PF (Public Facilities).",
-          "topics": [
-            "Transportation",
-            "Parks & Open Space",
-            "Downtown & Business"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "3",
-          "title": "PUBLIC HEARING/QUASI-JUDICIAL. 762 San Antonio Road [24PLN‐00120]: Request for Recommendation on a Major Architectural Review Application to Demolish Three Existing Commercial Buildings and Construct an Eight-Story Multi-Family Residential Building Containing 228 Rental Apartments. Thirteen (13) Percent of the Units (30 Units) Would be Deed Restricted to Serve Lower Income Households. The Project is Proposed in Accordance with California Government Code Section 65589.5(d)(5) “Builders Remedy\". A Senate Bill 330 Pre-Application was Filed January 9, 2024. CEQA Status: An Addendum to the Previously Certified Environmental Impact Report for the Housing Incentive Program Expansion and 788 San Antonio Mixed Use Project (SCH # 2019090070) has Been Prepared. Zoning District: CS (AD); Service Commercial (Automobile Dealership). Supplemental Report Added",
-          "topics": [
-            "Housing",
-            "Arts & Culture",
-            "Downtown & Business"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "4",
-          "title": "Draft Architectural Review Board Meeting Minutes for May 7, 2026",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "A",
-          "title": "Public Comments",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
-    },
     {
       "id": 2839,
       "body": "City Council",
@@ -6535,22 +6353,31 @@
           "elapsedSec": 0
         },
         {
+          "num": "AA1",
+          "title": "Midpeninsula Regional Open Space District Introduction and Update Presentation to Palo Alto City Council New Item Added",
+          "topics": [
+            "Parks & Open Space"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
           "num": "2",
           "title": "CONFERENCE WITH CITY ATTORNEY-EXISTING LITIGATION; POTENTIAL LITIGATION Subject: Stanford53101 LLC, v. City of Palo Alto et al. U.S. District Court Case No. 5:26-CV-07342-NC 531 Stanford Avenue, Palo Alto Authority: Government Code Section 54956.9(d)(1) and 54956.9(d)(2) Two Cases, as Defendant; One Case, as Defendant",
           "topics": [
             "Other"
           ],
-          "schedTime": "5:35 PM",
-          "elapsedSec": 300
+          "schedTime": "5:45 PM",
+          "elapsedSec": 900
         },
         {
           "num": "3",
-          "title": "Adoption of a Resolution Accepting the Statement of Votes and Certificate of Election Results and Declaring the Results of the Consolidated Municipal Election Held on November 3, 2026 (Election of Three City Council Members and Approval of Measure J); CEQA status - not a project.",
+          "title": "Adoption of a Resolution Accepting the Statement of Votes and Certificate of Election Results and Declaring the Results of the Consolidated Municipal Election Held on November 3, 2026 (Election of Three City Council Members and Approval of Measure J); CEQA status - not a project. Late Packet Report Added",
           "topics": [
             "Other"
           ],
-          "schedTime": "7:00 PM",
-          "elapsedSec": 5400
+          "schedTime": "7:10 PM",
+          "elapsedSec": 6000
         },
         {
           "num": "4",
@@ -6558,8 +6385,8 @@
           "topics": [
             "Budget & Taxes"
           ],
-          "schedTime": "7:00 PM",
-          "elapsedSec": 5400
+          "schedTime": "7:10 PM",
+          "elapsedSec": 6000
         },
         {
           "num": "5",
@@ -6567,8 +6394,8 @@
           "topics": [
             "Other"
           ],
-          "schedTime": "7:00 PM",
-          "elapsedSec": 5400
+          "schedTime": "7:10 PM",
+          "elapsedSec": 6000
         },
         {
           "num": "6",
@@ -6576,8 +6403,8 @@
           "topics": [
             "Budget & Taxes"
           ],
-          "schedTime": "7:00 PM",
-          "elapsedSec": 5400
+          "schedTime": "7:10 PM",
+          "elapsedSec": 6000
         },
         {
           "num": "7",
@@ -6586,8 +6413,8 @@
             "Climate & Utilities",
             "Budget & Taxes"
           ],
-          "schedTime": "7:00 PM",
-          "elapsedSec": 5400
+          "schedTime": "7:10 PM",
+          "elapsedSec": 6000
         },
         {
           "num": "8",
@@ -6595,8 +6422,8 @@
           "topics": [
             "Other"
           ],
-          "schedTime": "7:00 PM",
-          "elapsedSec": 5400
+          "schedTime": "7:10 PM",
+          "elapsedSec": 6000
         },
         {
           "num": "9",
@@ -6605,8 +6432,8 @@
             "Climate & Utilities",
             "Budget & Taxes"
           ],
-          "schedTime": "7:00 PM",
-          "elapsedSec": 5400
+          "schedTime": "7:10 PM",
+          "elapsedSec": 6000
         },
         {
           "num": "10",
@@ -6616,8 +6443,8 @@
             "Transportation",
             "Budget & Taxes"
           ],
-          "schedTime": "7:00 PM",
-          "elapsedSec": 5400
+          "schedTime": "7:10 PM",
+          "elapsedSec": 6000
         },
         {
           "num": "11",
@@ -6626,8 +6453,8 @@
             "Parks & Open Space",
             "Budget & Taxes"
           ],
-          "schedTime": "7:00 PM",
-          "elapsedSec": 5400
+          "schedTime": "7:10 PM",
+          "elapsedSec": 6000
         },
         {
           "num": "12",
@@ -6636,8 +6463,8 @@
             "Climate & Utilities",
             "Budget & Taxes"
           ],
-          "schedTime": "7:30 PM",
-          "elapsedSec": 7200
+          "schedTime": "7:40 PM",
+          "elapsedSec": 7800
         },
         {
           "num": "13",
@@ -6645,8 +6472,8 @@
           "topics": [
             "Housing"
           ],
-          "schedTime": "8:15 PM",
-          "elapsedSec": 9900
+          "schedTime": "8:25 PM",
+          "elapsedSec": 10500
         },
         {
           "num": "A",
@@ -6654,8 +6481,8 @@
           "topics": [
             "Climate & Utilities"
           ],
-          "schedTime": "7:05 PM",
-          "elapsedSec": 5700
+          "schedTime": "7:15 PM",
+          "elapsedSec": 6300
         },
         {
           "num": "B",
@@ -6663,8 +6490,8 @@
           "topics": [
             "Historic Preservation"
           ],
-          "schedTime": "7:05 PM",
-          "elapsedSec": 5700
+          "schedTime": "7:15 PM",
+          "elapsedSec": 6300
         },
         {
           "num": "C",
@@ -6672,8 +6499,8 @@
           "topics": [
             "Budget & Taxes"
           ],
-          "schedTime": "7:05 PM",
-          "elapsedSec": 5700
+          "schedTime": "7:15 PM",
+          "elapsedSec": 6300
         }
       ]
     },
@@ -6728,6 +6555,117 @@
       ]
     },
     {
+      "id": 3087,
+      "body": "Planning & Transportation Commission",
+      "bodySlug": "planning-and-transportation-commission",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "Planning & Transportation Commission Regular Meeting",
+      "date": "2026-12-09",
+      "startTime": "18:00",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20409",
+      "items": [
+        {
+          "num": "1",
+          "title": "Director's Report, Meeting Schedule, and Assignments",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "2",
+          "title": "Review Draft 2026 Comprehensive Plan Implementation Annual Progress Report and Draft 2023-2031 Housing Element Annual Progress Report and Recommend City Council Authorize Transmittal of the Reports to the Governor’s Office of Land Use and Climate Innovation and Department of Housing and Community Development, by April 1, 2027. 6:15 PM – 6:45 PM",
+          "topics": [
+            "Housing",
+            "Climate & Utilities",
+            "Arts & Culture"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "3",
+          "title": "PUBLIC HEARING / QUASI-JUDICIAL. 690 San Antonio Road [26PLN-00211]: Recommendation on Applicant’s Request for Approval of a Vesting Tentative Map to Subdivide a 3.30-Acre Parcel into Nine Residential Lots Consisting of 66 For-Sale Units and Five Common Area Lots for Private Roads, Alleys, and Open Space to Facilitate the Development Proposal under 26PLN-00212. The Applicant Is Proposing to Include 15% of Units at Below Market Rate and Utilizes State Density Bonus Provisions. CEQA Status: Exempt Pursuant to Assembly Bill 130 (Public Resources Code section 21080.66). Zoning District: PC-4843. 6:45 PM – 7:45 PM",
+          "topics": [
+            "Housing",
+            "Climate & Utilities",
+            "Parks & Open Space"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "4",
+          "title": "Special Election of Chair and Vice Chair 7:45 PM – 8:15 PM",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "A",
+          "title": "Public Comment",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        }
+      ]
+    },
+    {
+      "id": 3068,
+      "body": "Historic Resources Board",
+      "bodySlug": "historic-resources-board",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "Historic Resources Board Regular Meeting",
+      "date": "2026-12-10",
+      "startTime": "08:30",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20277",
+      "items": [
+        {
+          "num": "1",
+          "title": "Historic Resources Board Schedule of Meetings and Assignments",
+          "topics": [
+            "Historic Preservation"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "2",
+          "title": "South of Forest Area (SOFA) Coordinated Area Plan Objective Design Standards Study Session. CEQA Status: Exempt under CEQA Guidelines Section 15262.",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "3",
+          "title": "Recommendation on an Ordinance Amending Palo Alto Municipal Code Titles 2 and 16 to Address Direction from City Council Regarding Streamlining the Functions of the Historic Resources Board. CEQA Status: Exempt Pursuant to CEQA Guidelines Section 15061(b)(3). This item has been rescheduled for 1/14/27",
+          "topics": [
+            "Historic Preservation"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "A",
+          "title": "Public Comment",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        }
+      ]
+    },
+    {
       "id": 3117,
       "body": "Climate Action and Sustainability Committee",
       "bodySlug": "climate-action-and-sustainability-committee",
@@ -6758,7 +6696,7 @@
         },
         {
           "num": "1",
-          "title": "Sustainability and Climate Action Plan Quarterly Communications Update; CEQA Status – Not a Project.",
+          "title": "Sustainability and Climate Action Plan Quarterly Communications Update; CEQA Status – Not a Project. Late Packet Report Added",
           "topics": [
             "Climate & Utilities",
             "Arts & Culture"
@@ -6768,9 +6706,331 @@
         },
         {
           "num": "2",
-          "title": "Preliminary Emissions Reduction Results from Modeling of Strategies for Community-Wide Electrification for Future City Council Consideration; CEQA Status – Not a Project.",
+          "title": "Preliminary Emissions Reduction Results from Modeling of Strategies for Community-Wide Electrification for Future City Council Consideration; CEQA Status – Not a Project. Late Packet Report Added",
           "topics": [
             "Climate & Utilities"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        }
+      ]
+    },
+    {
+      "id": 2852,
+      "body": "City Council",
+      "bodySlug": "city-council",
+      "bodyEmail": "city.council@PaloAlto.gov",
+      "title": "City Council Special Meeting",
+      "date": "2026-12-14",
+      "startTime": "16:30",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=18815",
+      "items": [
+        {
+          "num": "1",
+          "title": "Proclamation Expressing Appreciation to Hung Nguyen Upon His Retirement",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "4:30 PM",
+          "elapsedSec": 0
+        },
+        {
+          "num": "2",
+          "title": "Proclamation Recognizing the Palo Alto Youth Climate Advisory Board",
+          "topics": [
+            "Climate & Utilities"
+          ],
+          "schedTime": "4:35 PM",
+          "elapsedSec": 300
+        },
+        {
+          "num": "3",
+          "title": "CONFERENCE WITH CITY ATTORNEY-EXISTING LITIGATION; POTENTIAL LITIGATION Subject: Willow Project LLC v. City of Menlo Park et al., Case No. 26-CIV-07675 Authority: Government Code Sections 54956.9(d)(1) and 54956.9(d)(2) One Case",
+          "topics": [
+            "Parks & Open Space"
+          ],
+          "schedTime": "4:45 PM",
+          "elapsedSec": 900
+        },
+        {
+          "num": "4",
+          "title": "Approval of Minutes from November 30, 2026 Meeting",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "5",
+          "title": "Adoption of a Resolution approving Amendment Number 1 to Project Agreement Number 3 with the Transmission Agency of Northern California to Clarify that Changes to Transfer Capability do not Require Formal Amendment and to Make Additional Administrative Changes. CEQA Status – not a project",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "6",
+          "title": "QUASI-JUDICIAL. 250 Hamilton Avenue [26PLN-00229]. Appeal of a Director’s Approval of Two Tier 2 General Wireless Communication Facilities to Collocate New Antennas, Remote Radio Units (RRUs), Seven-Foot Fiberglass Pole Extensions and Associated Equipment on Existing City-Owned Wood Utility Poles in the Public Right-of-Way (ROW) Near 670 Guinda Street and 754 Homer Avenue. CEQA Status: Exempt Pursuant to California Environmental Quality Act (CEQA) Guideline Sections 15301 (Existing Facilities) and 15303 (Accessory/Small Structures). Zoning District: Not Applicable (Public ROW).",
+          "topics": [
+            "Transportation",
+            "Climate & Utilities",
+            "Parks & Open Space"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "7",
+          "title": "Accept the City of Palo Alto’s Audited Financial Statements as of June 30, 2026, and the Macias, Gini & O’Connell Management Letter; Approve the FY 2026 Annual Comprehensive Financial Report (ACFR), FY 2026 Year-End Budget Adjustments in Various Funds, and FY 2027 Budget Adjustments in the Capital Improvement Fund as Recommended by the Finance Committee; CEQA Status – Not a Project.",
+          "topics": [
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "8",
+          "title": "Adoption of a Resolution Approving and Attesting to the Veracity of the City's 2025 Annual Power Source Disclosure and Power Content Label Reports; CEQA Status: Not a project",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "9",
+          "title": "Adoption of a Resolution Authorizing the City Manager to Negotiate and Execute a Public Works Contract With a To-Be-Determined Contractor to Repair and Refurbish an On-Load Tap Changer at Adobe Creek Substation For Up To a Total Not-to-Exceed Amount of $450,000; CEQA – Not a Project Under CEQA Guidelines Section 15378(b)(5)",
+          "topics": [
+            "Parks & Open Space",
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "10",
+          "title": "Approval of Contract Amendment Number 4 to Contract C23183770 with Townsend Public Affairs, Inc. In the amount of $101,400 to Revise the Not-to-Exceed Total to $845,400 and to Extend the Term for an Additional Year of Services (the fourth of four one-year options to renew) for State Legislative Advocacy and Grant Consulting and Compliance Services; CEQA Status – Not a Project",
+          "topics": [
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "11",
+          "title": "Adoption of Proposed Revisions to the Retiree Benefit Funding Policy as Recommended by the Finance Committee. CEQA Status – Not a Project​",
+          "topics": [
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "12",
+          "title": "Approval of a Resolution Approving and Authorizing the City Manager to Execute Agreements with the California Department of Tax and Fee Administration for the Administration and Collection of the City's Transactions and Use Tax; CEQA Status – Not a Project.",
+          "topics": [
+            "Arts & Culture",
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "13",
+          "title": "Approval of Amendment No. 3 to Contract No. C21179265E with Tanner Pacific, Inc. to Increase the Contract Amount by $1,253,375 to $2,350,970 and to Extend the Contract Term to March 31, 2029 for Construction Management Services related to the Gravity Thickener Rehabilitation Project at the Regional Water Quality Control Plant, Budgeted under the Plant Repair, Retrofit, and Equipment Replacement Project (WQ-19002); CEQA Status – Exempt Under CEQA Guidelines Section 15301",
+          "topics": [
+            "Climate & Utilities",
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "14",
+          "title": "Policy and Services Committee Recommendation to the City Council to Change the City Council Procedures and Protocols Handbook to Allow City Council Colleagues' Memos to be Referred to a Board or Commission; CEQA - Not a Project",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "15",
+          "title": "Approval of a Lease Agreement Amendment No. 4 Between the City of Palo Alto and Ada's Café for the Community Center Café at Mitchell Park for a Five-Year Term; CEQA Status – Categorically Exempt under CEQA Guidelines 15061(b)(3) and 15301",
+          "topics": [
+            "Parks & Open Space"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "16",
+          "title": "Approval of General Services Contract No. C27198038 with West Coast Arborists, Inc. for Tree Pruning and Removal Services, in an Amount Not-to-Exceed $7,517,928 for a Five-Year term; CEQA status – Exempt per Section 15301(h) (maintenance of existing landscape)",
+          "topics": [
+            "Parks & Open Space",
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "17",
+          "title": "Adopt a Resolution of Local Support Authorizing the City of Palo Alto to Accept Grant Funding to Install New EV Chargers at City Sites Through the Metropolitan Transportation Commission in the Estimated Amount of $1,552,000 and Commit Necessary Matching Funds; Authorize the City Manager to Execute a Reimbursement Agreement with Palo Alto Unified School District for School Sites; and Amend the Fiscal Year 2027 Budget Appropriation in the Capital Improvement Fund and Electric Fund; CEQA Status – Exempt Under CEQA Guidelines Section 15303 (Small Structures)",
+          "topics": [
+            "Transportation",
+            "Climate & Utilities",
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "18",
+          "title": "Authorization for the City Manager or Designee to Negotiate and Execute a Purchase Agreement for the Acquisition of 1900 Embarcadero Road (APN 008-03-071) for $11,900,000 plus typical closing costs and amend the FY 2027 Budget Appropriation in the Wastewater Treatment Fund for the New Laboratory and Environmental Services Building (WQ-14002); CEQA Status – Exempt Under CEQA Guidelines Sections 15301 and section 15061(b)(3)",
+          "topics": [
+            "Climate & Utilities",
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:25 PM",
+          "elapsedSec": 6900
+        },
+        {
+          "num": "19",
+          "title": "Discussion Regarding a Report from the City’s Independent Police Auditor (IPA) on Automated License Plate Recognition (ALPR) Technology and Possible Direction to Amend or Terminate ALPR Contract with Flock Safety or Alternate Provider; CEQA – Not a Project",
+          "topics": [
+            "Crime, Policing, and Public Safety",
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:55 PM",
+          "elapsedSec": 8700
+        },
+        {
+          "num": "20",
+          "title": "Discussion and Potential Action Related to Oversized Vehicle Parking Restrictions; CEQA status - not a project/categorically exempt.",
+          "topics": [
+            "Transportation",
+            "Parks & Open Space"
+          ],
+          "schedTime": "8:25 PM",
+          "elapsedSec": 14100
+        },
+        {
+          "num": "A",
+          "title": "Fiscal Year 2027 First Quarter Financial Status Report",
+          "topics": [
+            "Arts & Culture",
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:30 PM",
+          "elapsedSec": 7200
+        },
+        {
+          "num": "B",
+          "title": "Monthly Investment Report - October 2026 (Unaudited)",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "6:30 PM",
+          "elapsedSec": 7200
+        },
+        {
+          "num": "C",
+          "title": "Housing Stability and Homelessness in Palo Alto",
+          "topics": [
+            "Housing"
+          ],
+          "schedTime": "6:30 PM",
+          "elapsedSec": 7200
+        },
+        {
+          "num": "D",
+          "title": "2025 Annual Airport Noise Report and 2026 Noise Initiatives",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "6:30 PM",
+          "elapsedSec": 7200
+        },
+        {
+          "num": "E",
+          "title": "Semiannual Update on the Status of Capital Improvement Program Projects; CEQA Status – Not a Project",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "6:30 PM",
+          "elapsedSec": 7200
+        }
+      ]
+    },
+    {
+      "id": 3112,
+      "body": "Finance Committee",
+      "bodySlug": "finance-committee",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "Finance Committee Special Meeting",
+      "date": "2026-12-15",
+      "startTime": "14:00",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20574",
+      "items": [
+        {
+          "num": "1",
+          "title": "Finance Committee Discussion for Director of Human Resources Department Recruitment and Input of Candidate's Key Characteristics and Salary; CEQA Status - Not a project",
+          "topics": [
+            "Arts & Culture"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "2",
+          "title": "Discussion and Update on the Fiscal Year 2028 Preliminary Utilities Financial Forecast and Rate Projections",
+          "topics": [
+            "Climate & Utilities",
+            "Budget & Taxes"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "3",
+          "title": "Status Update on Calendar Year (CY) 2026 Finance Committee Referrals. CEQA Status – Not a Project.​",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        }
+      ]
+    },
+    {
+      "id": 3026,
+      "body": "Economic Development Committee",
+      "bodySlug": "economic-development-committee",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "Economic Development Committee Regular Meeting",
+      "date": "2026-12-16",
+      "startTime": "16:15",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=19991",
+      "items": [
+        {
+          "num": "1",
+          "title": "Recommend the City Council Approve a Capacity Reservation Agreement Structure and Reservation Charge, within Staff’s Existing Framework for Managing Electric System Capacity Requests; CEQA Status - Not a Project.",
+          "topics": [
+            "Climate & Utilities"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "2",
+          "title": "Economic Development Activity Report for December 2026 and Discussion on 2027 Economic Development Priorities; CEQA – Not a Project.",
+          "topics": [
+            "Downtown & Business"
           ],
           "schedTime": null,
           "elapsedSec": null
@@ -6779,6 +7039,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Palo Alto chamber accepts nominations for Tall Trees",
+      "source": "Palo Alto Online",
+      "date": "2026-12-04",
+      "url": "https://www.paloaltoonline.com/community/2026/12/04/palo-alto-chamber-accepts-nominations-for-tall-trees/",
+      "topics": [
+        "Parks & Open Space"
+      ],
+      "summary": "The Palo Alto Chamber of Commerce is now accepting nominations for the 2027 Tall Tree Awards. The post Palo Alto chamber accepts nominations for Tall Trees appeared first on Palo A"
+    },
     {
       "title": "Menlo Park settles with skyscraper developer, clearing way for controversial project on Palo Alto border",
       "source": "Palo Alto Online",
@@ -6953,16 +7223,6 @@
         "Arts & Culture"
       ],
       "summary": "Responding to Palo Alto’s recent push to add more housing, Stanford University is proposing to build nearly 200 apartments as part of a new mixed-use complex on its property in Sta"
-    },
-    {
-      "title": "Abrupt closure of 98-year-old Cook’s Seafood rattles Menlo Park community",
-      "source": "Palo Alto Online",
-      "date": "2026-11-04",
-      "url": "https://www.paloaltoonline.com/menlo-park/2026/11/04/abrupt-closure-of-98-year-old-cooks-seafood-rattles-menlo-park-community/",
-      "topics": [
-        "Parks & Open Space"
-      ],
-      "summary": "For 98 years, Cook’s Seafood provided fresh fish and seafood to Menlo Park and surrounding communities. Its abrupt closure came as a shock to both patrons and its roughly 45 employ"
     },
     {
       "title": "Amid lawsuit, Menlo Park mayor makes third attempt to reach state AG about controversial high-rise project",
