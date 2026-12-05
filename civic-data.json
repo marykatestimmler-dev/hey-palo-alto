@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T17:56:53.546Z",
+  "generatedAt": "2026-12-05T17:57:44.420Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-04",
-    "to": "2027-06-04"
+    "from": "2026-06-05",
+    "to": "2027-06-05"
   },
   "bodies": [
     {
@@ -7040,6 +7040,16 @@
   ],
   "news": [
     {
+      "title": "Palo Alto Greek restaurant debuts late-night sushi program",
+      "source": "Palo Alto Online",
+      "date": "2026-12-04",
+      "url": "https://www.paloaltoonline.com/palo-alto/2026/12/04/palo-alto-greek-restaurant-will-soon-debut-late-night-sushi-program/",
+      "topics": [
+        "Downtown & Business"
+      ],
+      "summary": "By day, Taverna is an upscale farm-to-table Greek restaurant in downtown Palo Alto. By night, it intends to transform its vibes into that of a Greek beach club – minus the beach, o"
+    },
+    {
       "title": "Palo Alto chamber accepts nominations for Tall Trees",
       "source": "Palo Alto Online",
       "date": "2026-12-04",
@@ -7117,18 +7127,6 @@
         "Arts & Culture"
       ],
       "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer While leaders in San Mateo County and San Jose have banned new data centers, Palo Alto city officials are welcoming them as long as [..."
-    },
-    {
-      "title": "Few interested in city fiber — just 22 homes sign up for service",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-11-28",
-      "url": "https://padailypost.com/2026/11/28/few-interested-in-city-fiber-just-22-homes-sign-up-for-service/",
-      "topics": [
-        "Climate & Utilities",
-        "Arts & Culture",
-        "Downtown & Business"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto’s city-owned fiber business has spent $6.3 million and signed up 22 active customers, Utilities Director Alan Kurotori said in"
     },
     {
       "title": "Opinion: There are ways to increase affordable housing here",
