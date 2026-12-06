@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T17:57:44.420Z",
+  "generatedAt": "2026-12-06T17:51:58.335Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-05",
-    "to": "2027-06-05"
+    "from": "2026-06-06",
+    "to": "2027-06-06"
   },
   "bodies": [
     {
@@ -7040,6 +7040,16 @@
   ],
   "news": [
     {
+      "title": "Residents to rally against controversial Sunset skyscraper development",
+      "source": "Palo Alto Online",
+      "date": "2026-12-06",
+      "url": "https://www.paloaltoonline.com/housing/2026/12/05/residents-to-rally-against-controversial-sunset-skyscraper-development/",
+      "topics": [
+        "Parks & Open Space"
+      ],
+      "summary": "A group of Menlo Park and Palo Alto residents are planning to hold a demonstration Tuesday, Dec. 8, at 4 p.m. at the intersection of Willow and Middlefield roads to oppose a contro"
+    },
+    {
       "title": "Palo Alto Greek restaurant debuts late-night sushi program",
       "source": "Palo Alto Online",
       "date": "2026-12-04",
@@ -7231,18 +7241,6 @@
         "Parks & Open Space"
       ],
       "summary": "On Oct. 29, Menlo Park Mayor Betsy Nash sent a third letter inviting Attorney General Rob Bonta to visit 80 Willow Road and learn more about the controversial mega-project. Nash’s "
-    },
-    {
-      "title": "Mollie Stone’s housing project adds more parking at city’s request",
-      "source": "Palo Alto Online",
-      "date": "2026-11-03",
-      "url": "https://www.paloaltoonline.com/housing/2026/11/02/mollie-stones-housing-project-adds-more-parking-at-citys-request/",
-      "topics": [
-        "Housing",
-        "Transportation",
-        "Parks & Open Space"
-      ],
-      "summary": "Responding to criticisms from the City Council, the developer behind the three-building project at the site of Mollie Stone's has agreed to add a layer of parking. The post Mollie "
     },
     {
       "title": "Stanford Research Park celebrates 75 years as Silicon Valley’s engine of innovation",
