@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T17:51:58.335Z",
+  "generatedAt": "2026-12-07T22:51:29.974Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-06",
-    "to": "2027-06-06"
+    "from": "2026-06-07",
+    "to": "2027-06-07"
   },
   "bodies": [
     {
@@ -6340,7 +6340,7 @@
       "title": "City Council Regular Meeting",
       "date": "2026-12-07",
       "startTime": "17:30",
-      "videoId": null,
+      "videoId": "aLJfykEtcns",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=18809",
       "items": [
         {
@@ -6512,7 +6512,7 @@
       "title": "Policy & Services Committee Regular Meeting",
       "date": "2026-12-08",
       "startTime": "18:00",
-      "videoId": null,
+      "videoId": "By3OPQEwy0g",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=18418",
       "items": [
         {
@@ -6562,7 +6562,7 @@
       "title": "Planning & Transportation Commission Regular Meeting",
       "date": "2026-12-09",
       "startTime": "18:00",
-      "videoId": null,
+      "videoId": "xGbirznm9NE",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20409",
       "items": [
         {
@@ -6624,7 +6624,7 @@
       "title": "Historic Resources Board Regular Meeting",
       "date": "2026-12-10",
       "startTime": "08:30",
-      "videoId": null,
+      "videoId": "ASZkPI2At0U",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20277",
       "items": [
         {
@@ -6666,6 +6666,18 @@
       ]
     },
     {
+      "id": 3092,
+      "body": "Human Relations Commission",
+      "bodySlug": "human-relations-commission",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "Human Relations Commission Meeting Regular Meeting - CANCELLED",
+      "date": "2026-12-10",
+      "startTime": "18:00",
+      "videoId": null,
+      "agendaUrl": null,
+      "items": []
+    },
+    {
       "id": 3117,
       "body": "Climate Action and Sustainability Committee",
       "bodySlug": "climate-action-and-sustainability-committee",
@@ -6673,7 +6685,7 @@
       "title": " Climate Action and Sustainability Committee Special Meeting",
       "date": "2026-12-11",
       "startTime": "14:00",
-      "videoId": null,
+      "videoId": "b1ugQDnLyOM",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20607",
       "items": [
         {
@@ -7040,6 +7052,16 @@
   ],
   "news": [
     {
+      "title": "Tamarine to move into former Il Fornaio space in downtown Palo Alto",
+      "source": "Palo Alto Online",
+      "date": "2026-12-07",
+      "url": "https://www.paloaltoonline.com/palo-alto/2026/12/07/tamarine-to-move-into-former-il-fornaio-space-in-downtown-palo-alto/",
+      "topics": [
+        "Downtown & Business"
+      ],
+      "summary": "After more than two decades on University Avenue, Tamarine is relocating just around the corner to the el PRADO Hotel. The post Tamarine to move into former Il Fornaio space in dow"
+    },
+    {
       "title": "Residents to rally against controversial Sunset skyscraper development",
       "source": "Palo Alto Online",
       "date": "2026-12-06",
@@ -7199,16 +7221,6 @@
         "Budget & Taxes"
       ],
       "summary": "Silicon Valley moves at a fast pace. From grab-and-go coffee shops to drive-thrus, speed is often prioritized in the service industry. But for Amblett, a new pour-over coffee pop-u"
-    },
-    {
-      "title": "After 27 years in Mountain View, Vaso Azzurro prepares to close",
-      "source": "Palo Alto Online",
-      "date": "2026-11-11",
-      "url": "https://www.paloaltoonline.com/mountain-view/2026/11/10/after-27-years-in-mountain-view-vaso-azzurro-prepares-to-close/",
-      "topics": [
-        "Downtown & Business"
-      ],
-      "summary": "After service on Wednesday, Vaso Azzurro will no longer be at its longtime address in downtown Mountain View. Michael Sadri said he hopes to reopen Vaso Azzurro in a new space with"
     },
     {
       "title": "New housing project bolsters city’s vision for future of San Antonio",
