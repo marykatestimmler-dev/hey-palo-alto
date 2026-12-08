@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T22:51:29.974Z",
+  "generatedAt": "2026-12-08T21:22:00.168Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-07",
-    "to": "2027-06-07"
+    "from": "2026-06-08",
+    "to": "2027-06-08"
   },
   "bodies": [
     {
@@ -109,197 +109,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 2839,
-      "body": "City Council",
-      "bodySlug": "city-council",
-      "bodyEmail": "city.council@PaloAlto.gov",
-      "title": "City Council Regular Meeting",
-      "date": "2026-06-08",
-      "startTime": "17:30",
-      "videoId": "rFR87IwKch4",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=18733",
-      "items": [
-        {
-          "num": "1",
-          "title": "Proclamation Expressing Appreciation to Daniel Bergen Upon Retirement",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "5:30 PM",
-          "elapsedSec": 0
-        },
-        {
-          "num": "2",
-          "title": "Proclamation Expressing Appreciation to Julie Weiss Upon Retirement",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "5:30 PM",
-          "elapsedSec": 0
-        },
-        {
-          "num": "3",
-          "title": "Adoption of a Resolution Calling for a General Municipal Election to be held on November 3, 2026; CEQA Status – Not a Project",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "4",
-          "title": "Recommendation from the Council Appointed Officers Committee to City Council to approve the FY26 Council Appointed Officers annual evaluation process timeline, the modified CAO self-evaluation questions and Council interview questions for the annual evaluation process - CEQA: Not a Project",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "5",
-          "title": "Accept the City of Palo Alto Utility Reserves Advisory Report and Public Safety Staffing and Overtime Audit as recommended by the Policy & Services Committee. CEQA Status: Not a Project. At-Places Supplemental Report added, Public Comment",
-          "topics": [
-            "Climate & Utilities",
-            "Crime, Policing, and Public Safety",
-            "Budget & Taxes"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "6",
-          "title": "Approval of the City of Palo Alto's Permanent Water Use Ordinance. CEQA Status: Exempt under CEQA Guidelines Sections 15307 and 15308.",
-          "topics": [
-            "Climate & Utilities"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "7",
-          "title": "Approval of Purchase Order C27197380 with Optiv Security, Utilizing a State of California Department of General Services Software Licensing Program (SLP) SLP-24-70-0184Z Contract, to Procure Varonis Systems for a Three-Year Term with an Annual Amount of $154,043 for a Total Not-To-Exceed Amount of $462,129. CEQA Status - exempt under CEQA regulation § 15061(b)(3).",
-          "topics": [
-            "Arts & Culture",
-            "Budget & Taxes"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "8",
-          "title": "Approval of Construction Contract C26197221 with Valentine Corporation in an Amount Not-to-Exceed $503,990 and Authorization for the City Manager or Their Designee to Negotiate and Execute Change Orders for Related Additional but Unforeseen Work that May Develop During the Project up to a Not‐to‐Exceed Amount of $50,399, for the Guardrail Repair Project, Capital Improvement Program Project PE-86070; CEQA Status – Exempt under Section 15301(c) and 15301(d)",
-          "topics": [
-            "Transportation",
-            "Budget & Taxes"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "9",
-          "title": "Approval of Professional Services Contract Number C27196575 with Presidio Systems, Inc. in the Amount Not-to-Exceed $938,452 for Closed-Circuit Television (CCTV) Sanitary Sewer Pipeline Inspection for a Period of Three Years; CEQA Status – Not a Project Under CEQA Guidelines Section 15378.",
-          "topics": [
-            "Budget & Taxes"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "10",
-          "title": "Approval of Amendment No. 1 with Eight Professional Services Contracts for IT On-Call Services: Contract C26193247A INSPYR Solutions, C26193247B with AgreeYa Solutions, C26193247C with TechLink Systems, C26193247D with Compunnel Software Group, C26193247E with Progile Tech Inc, C26193247F with Omm IT Solutions, C26193247G with Infojini Inc, and C26193247H with California Creative Solutions Inc., to Increase the Not-to-Exceed Amount by $1.5 Million and Extend the Term through June 30, 2027; CEQA Status – Not a Project",
-          "topics": [
-            "Budget & Taxes"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "11",
-          "title": "QUASI-JUDICIAL. 405 Kipling Street [25PLN-00322] Approval of a Record of Land Use Action to Upgrade the Property Located at 405 Kipling Street From a Category 4 Resource on the Local Historic Inventory to a Category 2 Resource. CEQA Status: Not a Project Pursuant to Public Resources Code Section 21065.",
-          "topics": [
-            "Transportation",
-            "Parks & Open Space",
-            "Historic Preservation"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "12",
-          "title": "QUASI-JUDICIAL. 3980 El Camino Real (Buena Vista) [26PLN-00090]: Request for a Final Map to Subdivide a Single, 4.52-Acre Parcel into Two Parcels. The Subdivision would Facilitate Renovation of the Buena Vista Mobile Home Park as well as Future Construction of a 100% Affordable Apartment Building on the Resulting Parcels (24PLN-00041). A Tentative Map was Previously Approved on August 12, 2024. CEQA Status: Not a Project.",
-          "topics": [
-            "Parks & Open Space",
-            "Arts & Culture"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "13",
-          "title": "PUBLIC HEARING: Adopt a Resolution Adopting the 2025 Urban Water Management Plan and a Resolution Adopting the 2025 Water Shortage Contingency Plan. CEQA Status: Exempt under Water Code Sec. 10652. Public Comment, Staff Presentation",
-          "topics": [
-            "Climate & Utilities"
-          ],
-          "schedTime": "6:35 PM",
-          "elapsedSec": 3900
-        },
-        {
-          "num": "14",
-          "title": "Adopt an Ordinance and Resolution Calling an Election and Placing a ½ Cent (0.5%) Transactions and Use Tax Measure on the November 3, 2026 Ballot; and a Resolution Adopting Advisory Spending Guidelines for the Use of the Proceeds if the Measure Passes to Support Improving the Cubberley Community Center; CEQA Status - Not a Project. Late Packet Report Added, Staff Presentation, Public Comment",
-          "topics": [
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "15",
-          "title": "San Antonio Road Area Plan Core Scenario and Transportation Analysis Work Plan. CEQA Status: Exempt under CEQA Guidelines Section 15262. Staff Presentation, Public Comment",
-          "topics": [
-            "Transportation"
-          ],
-          "schedTime": "8:35 PM",
-          "elapsedSec": 11100
-        },
-        {
-          "num": "16",
-          "title": "CONFERENCE WITH CITY ATTORNEY-POTENTIAL LITIGATION Subject: Potential exposure to litigation Authority: Government Code Section 54956.9(d)(2) Number of potential cases: 1, as Defendant.",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "10:05 PM",
-          "elapsedSec": 16500
-        },
-        {
-          "num": "A",
-          "title": "439 Lincoln Avenue [26BLD-00812]: Notice of Demolition Application for a Significant Building within the Professorville Historic District",
-          "topics": [
-            "Historic Preservation"
-          ],
-          "schedTime": "10:05 PM",
-          "elapsedSec": 16500
-        },
-        {
-          "num": "B",
-          "title": "Monthly Investment Report - April 2026 (Unaudited)",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "10:05 PM",
-          "elapsedSec": 16500
-        },
-        {
-          "num": "C",
-          "title": "Status Report from the Oversized Vehicles (OSV) Ad Hoc Committee; CEQA Status - Not a Project.",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "10:05 PM",
-          "elapsedSec": 16500
-        }
-      ]
-    },
     {
       "id": 2781,
       "body": "Policy & Services Committee",
@@ -6354,7 +6163,7 @@
         },
         {
           "num": "AA1",
-          "title": "Midpeninsula Regional Open Space District Introduction and Update Presentation to Palo Alto City Council New Item Added",
+          "title": "Midpeninsula Regional Open Space District Introduction and Update Presentation to Palo Alto City Council New Item Added, Midpeninsula Regional Open Space Presentation",
           "topics": [
             "Parks & Open Space"
           ],
@@ -6437,7 +6246,7 @@
         },
         {
           "num": "10",
-          "title": "PUBLIC HEARING / QUASI-JUDICIAL. 531 Stanford [26PLN-00011]: Recommendation on Applicant’s Request for Approval of a Tentative Map to Subdivide One 31,363-Square-Foot Parcel into 20 Fee-Simple Lots with a Private Road. CEQA Status: Exempt Pursuant to Assembly Bill 130 (Public Resources Code section 21080.66). Zoning District: RM-30 (TOD) (Multifamily Residential with Transit Oriented Development Combining District).",
+          "title": "PUBLIC HEARING / QUASI-JUDICIAL. 531 Stanford [26PLN-00011]: Recommendation on Applicant’s Request for Approval of a Tentative Map to Subdivide One 31,363-Square-Foot Parcel into 20 Fee-Simple Lots with a Private Road. CEQA Status: Exempt Pursuant to Assembly Bill 130 (Public Resources Code section 21080.66). Zoning District: RM-30 (TOD) (Multifamily Residential with Transit Oriented Development Combining District). Public Comment",
           "topics": [
             "Housing",
             "Transportation",
@@ -6458,7 +6267,7 @@
         },
         {
           "num": "12",
-          "title": "Grid Modernization for Electrification Project Financing; Adopt a Resolution Authorizing the Issuance and Sale of Tax-Exempt Electric Revenue Bonds in a Principal Amount Not-to-Exceed $77,000,000, Approval of Electric Revenue Bond Indenture, First Supplemental Electric Revenue Bond Indenture of Trust, Official Statement, Bond Purchase Contract, and Authorizing Official Actions and Documents as Recommended by the Finance Committee; CEQA Status - Not a Project",
+          "title": "Grid Modernization for Electrification Project Financing; Adopt a Resolution Authorizing the Issuance and Sale of Tax-Exempt Electric Revenue Bonds in a Principal Amount Not-to-Exceed $77,000,000, Approval of Electric Revenue Bond Indenture, First Supplemental Electric Revenue Bond Indenture of Trust, Official Statement, Bond Purchase Contract, and Authorizing Official Actions and Documents as Recommended by the Finance Committee; CEQA Status - Not a Project Staff Presentation",
           "topics": [
             "Climate & Utilities",
             "Budget & Taxes"
@@ -6468,7 +6277,7 @@
         },
         {
           "num": "13",
-          "title": "Adoption of Two Ordinances Relating to Accessory Dwelling Units: (1) SECOND READING: Ordinance Amending Palo Alto Municipal Code Chapters in Titles 16 and 18 to Address Changes in State Law and Direction from City Council Regarding Accessory and Junior Accessory Dwelling Units. (2) FIRST READING: Adoption of a Temporary Ordinance Implementing New State Laws Effective January 1, 2027 and Further Amending ADU Regulations. CEQA Status: Exempt from the Provisions of the California Environmental Quality Act (CEQA) Pursuant to Public Resources Code Section 21080.17 and CEQA Guidelines Section 15061(b)(3).",
+          "title": "Adoption of Two Ordinances Relating to Accessory Dwelling Units: (1) SECOND READING: Ordinance Amending Palo Alto Municipal Code Chapters in Titles 16 and 18 to Address Changes in State Law and Direction from City Council Regarding Accessory and Junior Accessory Dwelling Units. (2) FIRST READING: Adoption of a Temporary Ordinance Implementing New State Laws Effective January 1, 2027 and Further Amending ADU Regulations. CEQA Status: Exempt from the Provisions of the California Environmental Quality Act (CEQA) Pursuant to Public Resources Code Section 21080.17 and CEQA Guidelines Section 15061(b)(3). Staff Presentation, Public Comment",
           "topics": [
             "Housing"
           ],
@@ -6535,7 +6344,7 @@
         },
         {
           "num": "3",
-          "title": "Discussion and Recommendation to City Council Regarding the 2027 City Council Priority Setting Process; CEQA – Not a Project",
+          "title": "Discussion and Recommendation to City Council Regarding the 2027 City Council Priority Setting Process; CEQA – Not a Project At Places Memo Added",
           "topics": [
             "Other"
           ],
@@ -6721,6 +6530,28 @@
           "title": "Preliminary Emissions Reduction Results from Modeling of Strategies for Community-Wide Electrification for Future City Council Consideration; CEQA Status – Not a Project. Late Packet Report Added",
           "topics": [
             "Climate & Utilities"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        }
+      ]
+    },
+    {
+      "id": 3248,
+      "body": "Planning and Development Services Director's Hearing",
+      "bodySlug": "planning-and-development-services-director-s-hearing",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "Planning and Development Services Director's Hearing",
+      "date": "2026-12-14",
+      "startTime": "13:00",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=21421",
+      "items": [
+        {
+          "num": "1",
+          "title": "PUBLIC HEARING/QUASI‐JUDICIAL. 275 Wilton Avenue [25PLN‐00317]: Request for Director’s Review of a Tentative Approval for an Individual Review Application to Allow Deconstruction of an Existing One-Story Residence and Construction of a 2,756-Square-Foot, Two-Story Single-Family Residence. CEQA Status: Exempt from the Provisions of CEQA in Accordance with CEQA Guidelines Section 15303 (New Construction). Zoning District: R-1 (Single-Family Residential).",
+          "topics": [
+            "Housing"
           ],
           "schedTime": null,
           "elapsedSec": null
@@ -7052,6 +6883,28 @@
   ],
   "news": [
     {
+      "title": "Can Palo Alto sue a neighboring city to stop a development? It’s happened before",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-08",
+      "url": "https://padailypost.com/2026/12/08/can-palo-alto-sue-a-neighboring-city-to-stop-a-development-its-happened-before/",
+      "topics": [
+        "Parks & Open Space"
+      ],
+      "summary": "BY DAVE PRICEDaily Post Editor If Palo Alto sues to stop a 39-story tower from going up in Menlo Park, it won’t be the first time in Mid-Peninsula history that [...]"
+    },
+    {
+      "title": "Menlo Park settles with another developer, will issue him a refund",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-08",
+      "url": "https://padailypost.com/2026/12/07/menlo-park-settles-with-another-developer-will-issue-him-a-refund/",
+      "topics": [
+        "Parks & Open Space",
+        "Arts & Culture",
+        "Budget & Taxes"
+      ],
+      "summary": "Read the lawsuit Read the settlement BY BRADEN CARTWRIGHTDaily Post Staff Writer The city of Menlo Park has settled a lawsuit with a developer who said the city’s fees for [...]"
+    },
+    {
       "title": "Tamarine to move into former Il Fornaio space in downtown Palo Alto",
       "source": "Palo Alto Online",
       "date": "2026-12-07",
@@ -7139,26 +6992,6 @@
         "Downtown & Business"
       ],
       "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted tonight (Nov. 30) to lease a downtown parking lot and pay $5.5 million so a developer can build public [..."
-    },
-    {
-      "title": "Palo Alto bans ICE from using city property",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-01",
-      "url": "https://padailypost.com/2026/11/30/palo-alto-bans-ice-from-using-city-property/",
-      "topics": [
-        "Arts & Culture"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted tonight (Nov. 30) to ban ICE from using city property for immigration enforcement amid an increase in local"
-    },
-    {
-      "title": "Data Centers are OK here, if …",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-11-30",
-      "url": "https://padailypost.com/2026/11/30/data-centers-are-ok-here-if/",
-      "topics": [
-        "Arts & Culture"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer While leaders in San Mateo County and San Jose have banned new data centers, Palo Alto city officials are welcoming them as long as [..."
     },
     {
       "title": "Opinion: There are ways to increase affordable housing here",
