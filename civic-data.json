@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T21:22:00.168Z",
+  "generatedAt": "2026-12-10T00:05:10.525Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-08",
-    "to": "2027-06-08"
+    "from": "2026-06-10",
+    "to": "2027-06-10"
   },
   "bodies": [
     {
@@ -109,47 +109,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 2781,
-      "body": "Policy & Services Committee",
-      "bodySlug": "policy-and-services-committee",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Policy & Services Committee Regular Meeting",
-      "date": "2026-06-09",
-      "startTime": "18:00",
-      "videoId": "NAiUPGg3Gik",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=18382",
-      "items": [
-        {
-          "num": "1",
-          "title": "Nonprofit Partnership Workplan: Follow-up Recommendation on Lease- Lawn Bowls Club lease extension. CEQA Status - Exempt under CEQA Guidelines section 15301. Staff Presentation",
-          "topics": [
-            "Arts & Culture"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "2",
-          "title": "Recommendation to the City Council Regarding Adoption of an Ordinance Adding New Chapter 9.75 (Fair Chance in Housing) to Title 9 (Public Peace, Morals, and Safety) of the Palo Alto Municipal Code to Limit the Use of Criminal History Information in Rental Housing Decisions. CEQA Status: Exempt Under CEQA Guidelines Section 15061(b)(3). Staff Presentation",
-          "topics": [
-            "Housing",
-            "Crime, Policing, and Public Safety"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "3",
-          "title": "Recommend Approval of the Office of the City Auditor Annual Risk Assessment and FY 2027 Audit Plan and Corresponding Task Orders. CEQA Status: Not a Project Title Updated, Late Packet Report Added, Staff Presentation",
-          "topics": [
-            "Crime, Policing, and Public Safety"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
-    },
     {
       "id": 3073,
       "body": "Planning & Transportation Commission",
@@ -6326,7 +6285,7 @@
       "items": [
         {
           "num": "1",
-          "title": "Review of Proposals, Including Draft Ordinances, to Update, Strengthen and Support the City’s Existing Seismic Hazards Identification Program, as Codified in Palo Alto Municipal Code Chapters 16.42 and Related Transfer of Development Rights Program Codified in 18.18.080 and Make a Recommendation to City Council For Approval. CEQA Status – Not a Project.",
+          "title": "Review of Proposals, Including Draft Ordinances, to Update, Strengthen and Support the City’s Existing Seismic Hazards Identification Program, as Codified in Palo Alto Municipal Code Chapters 16.42 and Related Transfer of Development Rights Program Codified in 18.18.080 and Make a Recommendation to City Council For Approval. CEQA Status – Not a Project. Staff Presentation",
           "topics": [
             "Other"
           ],
@@ -6335,7 +6294,7 @@
         },
         {
           "num": "2",
-          "title": "Discussion and Recommendation on the City’s 2027 Federal and State Legislative Guidelines and 2027 Utility Policy Guidelines and Update on State legislative activities. CEQA Status – Not a Project",
+          "title": "Discussion and Recommendation on the City’s 2027 Federal and State Legislative Guidelines and 2027 Utility Policy Guidelines and Update on State legislative activities. CEQA Status – Not a Project Staff Presentation",
           "topics": [
             "Climate & Utilities"
           ],
@@ -6344,7 +6303,7 @@
         },
         {
           "num": "3",
-          "title": "Discussion and Recommendation to City Council Regarding the 2027 City Council Priority Setting Process; CEQA – Not a Project At Places Memo Added",
+          "title": "Discussion and Recommendation to City Council Regarding the 2027 City Council Priority Setting Process; CEQA – Not a Project At Places Memo Added, Staff Presentation",
           "topics": [
             "Other"
           ],
@@ -6353,7 +6312,7 @@
         },
         {
           "num": "4",
-          "title": "Recommendation to the City Council on Adoption of an Ordinance Adding New Chapter 9.75 (Fair Chance in Housing) to Title 9 (Public Peace, Morals, and Safety) of the Palo Alto Municipal Code (PAMC) to Limit the Use of Criminal History Information in Rental Housing Decisions. CEQA Status: Exempt Under CEQA Guidelines Section 15061(b)(3).",
+          "title": "Recommendation to the City Council on Adoption of an Ordinance Adding New Chapter 9.75 (Fair Chance in Housing) to Title 9 (Public Peace, Morals, and Safety) of the Palo Alto Municipal Code (PAMC) to Limit the Use of Criminal History Information in Rental Housing Decisions. CEQA Status: Exempt Under CEQA Guidelines Section 15061(b)(3). Staff Presentation",
           "topics": [
             "Housing",
             "Crime, Policing, and Public Safety"
@@ -6385,7 +6344,7 @@
         },
         {
           "num": "2",
-          "title": "Review Draft 2026 Comprehensive Plan Implementation Annual Progress Report and Draft 2023-2031 Housing Element Annual Progress Report and Recommend City Council Authorize Transmittal of the Reports to the Governor’s Office of Land Use and Climate Innovation and Department of Housing and Community Development, by April 1, 2027. 6:15 PM – 6:45 PM",
+          "title": "Review Draft 2026 Comprehensive Plan Implementation Annual Progress Report and Draft 2023-2031 Housing Element Annual Progress Report and Recommend City Council Authorize Transmittal of the Reports to the Governor’s Office of Land Use and Climate Innovation and Department of Housing and Community Development, by April 1, 2027. Supplemental Report Added 6:15 PM – 6:45 PM",
           "topics": [
             "Housing",
             "Climate & Utilities",
@@ -6396,7 +6355,7 @@
         },
         {
           "num": "3",
-          "title": "PUBLIC HEARING / QUASI-JUDICIAL. 690 San Antonio Road [26PLN-00211]: Recommendation on Applicant’s Request for Approval of a Vesting Tentative Map to Subdivide a 3.30-Acre Parcel into Nine Residential Lots Consisting of 66 For-Sale Units and Five Common Area Lots for Private Roads, Alleys, and Open Space to Facilitate the Development Proposal under 26PLN-00212. The Applicant Is Proposing to Include 15% of Units at Below Market Rate and Utilizes State Density Bonus Provisions. CEQA Status: Exempt Pursuant to Assembly Bill 130 (Public Resources Code section 21080.66). Zoning District: PC-4843. 6:45 PM – 7:45 PM",
+          "title": "PUBLIC HEARING / QUASI-JUDICIAL. 690 San Antonio Road [26PLN-00211]: Recommendation on Applicant’s Request for Approval of a Vesting Tentative Map to Subdivide a 3.30-Acre Parcel into Nine Residential Lots Consisting of 66 For-Sale Units and Five Common Area Lots for Private Roads, Alleys, and Open Space to Facilitate the Development Proposal under 26PLN-00212. The Applicant Is Proposing to Include 15% of Units at Below Market Rate and Utilizes State Density Bonus Provisions. CEQA Status: Exempt Pursuant to Assembly Bill 130 (Public Resources Code section 21080.66). Zoning District: PC-4843. Supplemental Report Added 6:45 PM – 7:45 PM",
           "topics": [
             "Housing",
             "Climate & Utilities",
@@ -6850,6 +6809,82 @@
       ]
     },
     {
+      "id": 3162,
+      "body": "Parks and Recreation Commission",
+      "bodySlug": "parks-and-recreation-commission",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "Parks and Recreation Commission Special Meeting ",
+      "date": "2026-12-15",
+      "startTime": "19:00",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20899",
+      "items": [
+        {
+          "num": "1",
+          "title": "Approval of Minutes from November 24, 2026",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "2",
+          "title": "Council Liaison Report – 5 minutes",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "3",
+          "title": "Department Report – 20 minutes",
+          "topics": [
+            "Arts & Culture"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "4",
+          "title": "Ad Hoc Committees and Liaison Updates (Discussion) – 15 minutes",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "5",
+          "title": "2026 Annual Aquatics Performance Update by Team Sheeper, Inc. - 45 minutes",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "6",
+          "title": "Proposed Recreation Division 2027 Special Events Calendar – 45 minutes",
+          "topics": [
+            "Parks & Open Space"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "A",
+          "title": "Public Comments",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        }
+      ]
+    },
+    {
       "id": 3026,
       "body": "Economic Development Committee",
       "bodySlug": "economic-development-committee",
@@ -6882,6 +6917,37 @@
     }
   ],
   "news": [
+    {
+      "title": "Residents send balloon hundreds of feet in the air at rally to show scale of skyscraper project at Willow Road",
+      "source": "Palo Alto Online",
+      "date": "2026-12-09",
+      "url": "https://www.paloaltoonline.com/news/2026/12/09/residents-send-balloon-hundreds-of-feet-in-the-air-at-rally-against-willow-road-skyscraper-project-in-menlo-park/",
+      "topics": [
+        "Budget & Taxes"
+      ],
+      "summary": "At the intersection of Willow and Middlefield roads, a distant speck floated above a group of about 100 protesters who gathered just before sundown on Dec. 8. It wasn’t a bird. It "
+    },
+    {
+      "title": "50 years apart, Menlo College alums share advice for weathering Silicon Valley’s boom and busts",
+      "source": "Palo Alto Online",
+      "date": "2026-12-09",
+      "url": "https://www.paloaltoonline.com/education/2026/12/09/50-years-apart-menlo-college-alums-share-advice-for-weathering-silicon-valleys-boom-and-busts/",
+      "topics": [
+        "Arts & Culture"
+      ],
+      "summary": "When Chieri Abe was a student at Menlo College, she took the initiative to acquaint herself with alumna Frances Mann-Craik. “(Abe) walked up to me in the bookstore as brave as coul"
+    },
+    {
+      "title": "Council approves ‘radical’ new rules for backyard units",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-08",
+      "url": "https://padailypost.com/2026/12/08/council-approves-radical-new-rules-for-backyard-units/",
+      "topics": [
+        "Housing",
+        "Arts & Culture"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council has approved a “radical” change to residential neighborhoods, allowing homeowners to build up to five homes on pr"
+    },
     {
       "title": "Can Palo Alto sue a neighboring city to stop a development? It’s happened before",
       "source": "Palo Alto Daily Post",
@@ -6980,20 +7046,6 @@
       "summary": "Palo Alto leaders unanimously approved a fully affordable housing project on Monday night that would allow 72 housing units to rise from the downtown parking lot at the corner of L"
     },
     {
-      "title": "Plans for downtown lot into housing move forward",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-01",
-      "url": "https://padailypost.com/2026/11/30/plans-for-downtown-lot-into-housing-move-forward/",
-      "topics": [
-        "Housing",
-        "Transportation",
-        "Parks & Open Space",
-        "Arts & Culture",
-        "Downtown & Business"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted tonight (Nov. 30) to lease a downtown parking lot and pay $5.5 million so a developer can build public [..."
-    },
-    {
       "title": "Opinion: There are ways to increase affordable housing here",
       "source": "Palo Alto Online",
       "date": "2026-11-27",
@@ -7044,16 +7096,6 @@
         "Housing"
       ],
       "summary": "Fueled by state laws and local zoning reforms, Palo Alto has seen a surge of housing development, with more than 3,000 units now in the city's pipeline. The post Palo Alto sees hou"
-    },
-    {
-      "title": "Los Altos coffee brand debuts slow bar residency at Tal Palo",
-      "source": "Palo Alto Online",
-      "date": "2026-11-11",
-      "url": "https://www.paloaltoonline.com/los-altos/2026/11/11/los-altos-coffee-brand-debuts-slow-bar-residency-at-tal-palo/",
-      "topics": [
-        "Budget & Taxes"
-      ],
-      "summary": "Silicon Valley moves at a fast pace. From grab-and-go coffee shops to drive-thrus, speed is often prioritized in the service industry. But for Amblett, a new pour-over coffee pop-u"
     },
     {
       "title": "New housing project bolsters city’s vision for future of San Antonio",
