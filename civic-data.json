@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T00:05:10.525Z",
+  "generatedAt": "2026-12-11T02:36:22.340Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-10",
-    "to": "2027-06-10"
+    "from": "2026-06-11",
+    "to": "2027-06-11"
   },
   "bodies": [
     {
@@ -109,55 +109,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 3073,
-      "body": "Planning & Transportation Commission",
-      "bodySlug": "planning-and-transportation-commission",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Planning & Transportation Commission Regular Meeting",
-      "date": "2026-06-10",
-      "startTime": "18:00",
-      "videoId": "LpZqC6eI7Cc",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20312",
-      "items": [
-        {
-          "num": "1",
-          "title": "Director's Report, Meeting Schedule, and Assignments",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "2",
-          "title": "Recommend the City Council Adopt a Draft Ordinance Amending the Special Setback Map to Update the Special Setback Along a Portion of Hansen Way at 3300 El Camino Real to a 20-foot Setback. CEQA Status: Exempt Pursuant to CEQA Guidelines Section 15305 (Minor Alterations) 6:15 PM – 7:00 PM",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "3",
-          "title": "Approval of Planning & Transportation Commission Draft Summary Minutes of April 29, 2026",
-          "topics": [
-            "Transportation"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "A",
-          "title": "Public Comment",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
-    },
     {
       "id": 2968,
       "body": "Historic Resources Board",
@@ -6691,7 +6642,7 @@
         },
         {
           "num": "18",
-          "title": "Authorization for the City Manager or Designee to Negotiate and Execute a Purchase Agreement for the Acquisition of 1900 Embarcadero Road (APN 008-03-071) for $11,900,000 plus typical closing costs and amend the FY 2027 Budget Appropriation in the Wastewater Treatment Fund for the New Laboratory and Environmental Services Building (WQ-14002); CEQA Status – Exempt Under CEQA Guidelines Sections 15301 and section 15061(b)(3)",
+          "title": "Authorization for the City Manager or Designee to Negotiate and Execute a Purchase Agreement for the Acquisition of 1900 Embarcadero Road (APN 008-03-071) for $11,900,000 plus typical closing costs and amend the FY 2027 Budget Appropriation in the Wastewater Treatment Fund for the New Laboratory and Environmental Services Building (WQ-14002); CEQA Status – Exempt Under CEQA Guidelines Sections 15301 and section 15061(b)(3) Supplemental Report Added",
           "topics": [
             "Climate & Utilities",
             "Budget & Taxes"
@@ -6700,24 +6651,34 @@
           "elapsedSec": 6900
         },
         {
+          "num": "AA1",
+          "title": "Adoption of an Ordinance Amending Section 2.30.360 (Exemptions from Competitive Solicitation Requirements) of the Palo Alto Municipal Code to Establish a Limited Competitive Solicitation Exemption for Certain Wholesale Utility Commodity and Services Contracts, and Adoption of a Resolution Amending the City’s Energy Risk Management Policy to Establish Utilities Risk Oversight and Coordinating Committee Review of Such Transactions. CEQA – Not a Project New Item Added",
+          "topics": [
+            "Climate & Utilities",
+            "Budget & Taxes"
+          ],
+          "schedTime": "6:30 PM",
+          "elapsedSec": 7200
+        },
+        {
           "num": "19",
           "title": "Discussion Regarding a Report from the City’s Independent Police Auditor (IPA) on Automated License Plate Recognition (ALPR) Technology and Possible Direction to Amend or Terminate ALPR Contract with Flock Safety or Alternate Provider; CEQA – Not a Project",
           "topics": [
             "Crime, Policing, and Public Safety",
             "Budget & Taxes"
           ],
-          "schedTime": "6:55 PM",
-          "elapsedSec": 8700
+          "schedTime": "7:00 PM",
+          "elapsedSec": 9000
         },
         {
           "num": "20",
-          "title": "Discussion and Potential Action Related to Oversized Vehicle Parking Restrictions; CEQA status - not a project/categorically exempt.",
+          "title": "Discussion and Potential Action Related to Oversized Vehicle Parking Restrictions; CEQA status - not a project/categorically exempt. Supplemental Report(s) Added",
           "topics": [
             "Transportation",
             "Parks & Open Space"
           ],
-          "schedTime": "8:25 PM",
-          "elapsedSec": 14100
+          "schedTime": "8:30 PM",
+          "elapsedSec": 14400
         },
         {
           "num": "A",
@@ -6906,7 +6867,7 @@
         },
         {
           "num": "2",
-          "title": "Economic Development Activity Report for December 2026 and Discussion on 2027 Economic Development Priorities; CEQA – Not a Project.",
+          "title": "Economic Development Activity Report for December 2026 and Discussion on 2027 Economic Development Priorities; CEQA – Not a Project. Supplemental Report Added",
           "topics": [
             "Downtown & Business"
           ],
@@ -6914,9 +6875,114 @@
           "elapsedSec": null
         }
       ]
+    },
+    {
+      "id": 3069,
+      "body": "Architectural Review Board",
+      "bodySlug": "architectural-review-board",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "Architectural Review Board Regular Meeting",
+      "date": "2026-12-17",
+      "startTime": "08:30",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20284",
+      "items": [
+        {
+          "num": "1",
+          "title": "Director's Report, Meeting Schedule, and Upcoming Agenda Items",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "2",
+          "title": "PUBLIC HEARING / QUASI-JUDICIAL. 250 Hamilton Avenue [26PLN-00339]. Request by AT&T for Review of a Tier 2 Small Wireless Facility (SWF) to Collocate a New Antenna, Remote Radio Units (RRUs), and Associated Equipment on an Existing City-Owned Streetlight Pole in the Public Right-of-Way (ROW) at the Intersection of Ramona Street and Forest Avenue. CEQA Status: Exempt Pursuant to California Environmental Quality Act (CEQA) Guidelines Section 15303 (Accessory/Small Structures). Zoning District: Not Applicable (Public ROW).",
+          "topics": [
+            "Transportation",
+            "Parks & Open Space"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "A",
+          "title": "Public Comments",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        }
+      ]
+    },
+    {
+      "id": 3052,
+      "body": "Public Art Commission",
+      "bodySlug": "public-art-commission",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "Public Art Commission Regular Meeting",
+      "date": "2026-12-17",
+      "startTime": "19:00",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20165",
+      "items": [
+        {
+          "num": "1",
+          "title": "November 19. 2026 PAC Meeting Minutes",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "2",
+          "title": "1. University Avenue Tunnel Mural – Staff recommends the approval of artist Sorrel Raino-Tsui as the project artist for the upcoming murals in the pedestrian tunnels at University Avenue.",
+          "topics": [
+            "Transportation",
+            "Arts & Culture",
+            "Downtown & Business"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "3",
+          "title": "Code:ART 2027 – Staff update on the artist selection for the Lytton Plaza interactive artwork.",
+          "topics": [
+            "Arts & Culture"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        }
+      ]
+    },
+    {
+      "id": 2853,
+      "body": "City Council",
+      "bodySlug": "city-council",
+      "bodyEmail": "city.council@PaloAlto.gov",
+      "title": "City Council Regular Meeting - CANCELED ",
+      "date": "2026-12-21",
+      "startTime": "17:30",
+      "videoId": null,
+      "agendaUrl": null,
+      "items": []
     }
   ],
   "news": [
+    {
+      "title": "Stanford Terrace Inn plans win subdivision rights",
+      "source": "Palo Alto Online",
+      "date": "2026-12-10",
+      "url": "https://www.paloaltoonline.com/housing/2026/12/10/stanford-terrace-inn-redevelopment-wins-subdivision-victory/",
+      "topics": [
+        "Climate & Utilities"
+      ],
+      "summary": "The property that houses the rundown Stanford Terrace Inn on Stanford Avenue can now be split into 20 separate lots for a future townhome development, despite ongoing legal dispute"
+    },
     {
       "title": "Residents send balloon hundreds of feet in the air at rally to show scale of skyscraper project at Willow Road",
       "source": "Palo Alto Online",
@@ -7106,18 +7172,6 @@
         "Housing"
       ],
       "summary": "Palo Alto’s plan to transform a stretch of San Antonio Road into the city’s newest residential community received a boost Monday, when the City Council reviewed and largely support"
-    },
-    {
-      "title": "Stanford looks to build 8-story housing complex at Research Park",
-      "source": "Palo Alto Online",
-      "date": "2026-11-06",
-      "url": "https://www.paloaltoonline.com/housing/2026/11/06/stanford-looks-to-build-8-story-housing-complex-at-research-park/",
-      "topics": [
-        "Housing",
-        "Parks & Open Space",
-        "Arts & Culture"
-      ],
-      "summary": "Responding to Palo Alto’s recent push to add more housing, Stanford University is proposing to build nearly 200 apartments as part of a new mixed-use complex on its property in Sta"
     },
     {
       "title": "Amid lawsuit, Menlo Park mayor makes third attempt to reach state AG about controversial high-rise project",
