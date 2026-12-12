@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T02:36:22.340Z",
+  "generatedAt": "2026-12-12T02:27:23.267Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-11",
-    "to": "2027-06-11"
+    "from": "2026-06-12",
+    "to": "2027-06-12"
   },
   "bodies": [
     {
@@ -109,127 +109,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 2968,
-      "body": "Historic Resources Board",
-      "bodySlug": "historic-resources-board",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Historic Resources Board Regular Meeting",
-      "date": "2026-06-11",
-      "startTime": "08:30",
-      "videoId": "3kUMYWGgnjM",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=19611",
-      "items": [
-        {
-          "num": "1",
-          "title": "Historic Resources Board Schedule of Meetings and Assignments",
-          "topics": [
-            "Historic Preservation"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "2",
-          "title": "PUBLIC HEARING / QUASI-JUDICIAL. 439 Lincoln Avenue [26BLD-00812]: Recommendation on a Demolition Application for a Significant Building within the Professorville Historic District. CEQA Status: Exempt under CEQA Guidelines Section 15268 (Ministerial Projects). Zoning District: R-1 (Single Family)",
-          "topics": [
-            "Historic Preservation"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "3",
-          "title": "PUBLIC HEARING / QUASI-JUDICIAL. 243 Webster Street [25PLN-00052]: Request for Major Historic Resources Board Review for the Rehabilitation of an existing Category 2 resource including relocation of the residence and conversion to a duplex. CEQA Status: Exempt per CEQA Section 15303 (New Construction or Conversion of Small Structures). Zoning District: R-2 (Two Family Residential District).",
-          "topics": [
-            "Housing",
-            "Transportation",
-            "Parks & Open Space",
-            "Historic Preservation"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "4",
-          "title": "PUBLIC HEARING / QUASI-JUDICIAL. 855 Hamilton Avenue [26PLN-00021]: Request for Major Historic Resources Board Review for the Rehabilitation and First Floor Addition at the Rear of the Residence with Incidental Exterior Window and Door Replacements. CEQA Status: Exempt per CEQA Section 15303 (New Construction or Conversion of Small Structures). Zoning District: R-1 (Single Family Residential).",
-          "topics": [
-            "Housing",
-            "Historic Preservation"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "5",
-          "title": "Approval of Historic Resources Board Draft Minutes of April 9, 2026",
-          "topics": [
-            "Historic Preservation"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "A",
-          "title": "Public Comment",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
-    },
-    {
-      "id": 2870,
-      "body": "Human Relations Commission",
-      "bodySlug": "human-relations-commission",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Human Relations Commission Regular Meeting",
-      "date": "2026-06-11",
-      "startTime": "18:00",
-      "videoId": "wIAT_1kljLY",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=18939",
-      "items": [
-        {
-          "num": "1",
-          "title": "Presentation from the Non-Profit PATMA on Transportation Access and Mobility Support for the Vulnerable Residents of Palo Alto – Discussion – 30 minutes",
-          "topics": [
-            "Transportation"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "2",
-          "title": "Listening Session on Fire Prevention by Palo Alto Fire Department Staff Presentation",
-          "topics": [
-            "Crime, Policing, and Public Safety",
-            "Arts & Culture"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "3",
-          "title": "HRC Subcommittee Report Out and Work Plan Review – Discussion – 30 minutes",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "A",
-          "title": "Public Comments",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
-    },
     {
       "id": 3014,
       "body": "Climate Action and Sustainability Committee & Utilities Advisory Commission Joint",
@@ -6427,7 +6306,7 @@
         },
         {
           "num": "1",
-          "title": "Sustainability and Climate Action Plan Quarterly Communications Update; CEQA Status – Not a Project. Late Packet Report Added",
+          "title": "Sustainability and Climate Action Plan Quarterly Communications Update; CEQA Status – Not a Project. Late Packet Report Added, Staff Presentation",
           "topics": [
             "Climate & Utilities",
             "Arts & Culture"
@@ -6437,7 +6316,7 @@
         },
         {
           "num": "2",
-          "title": "Preliminary Emissions Reduction Results from Modeling of Strategies for Community-Wide Electrification for Future City Council Consideration; CEQA Status – Not a Project. Late Packet Report Added",
+          "title": "Preliminary Emissions Reduction Results from Modeling of Strategies for Community-Wide Electrification for Future City Council Consideration; CEQA Status – Not a Project. Late Packet Report Added, Staff Presentation",
           "topics": [
             "Climate & Utilities"
           ],
@@ -6960,6 +6839,18 @@
       ]
     },
     {
+      "id": 3154,
+      "body": "City Schools Liaison Committee",
+      "bodySlug": "city-schools-liaison-committee",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "City Schools Liaison Committee Special Meeting",
+      "date": "2026-12-17",
+      "startTime": "19:00",
+      "videoId": null,
+      "agendaUrl": null,
+      "items": []
+    },
+    {
       "id": 2853,
       "body": "City Council",
       "bodySlug": "city-council",
@@ -6973,6 +6864,38 @@
     }
   ],
   "news": [
+    {
+      "title": "Palo Alto likely to ban RV parking on city streets in 2027",
+      "source": "Palo Alto Online",
+      "date": "2026-12-11",
+      "url": "https://www.paloaltoonline.com/housing/2026/12/10/palo-alto-likely-to-ban-rv-parking-on-city-streets-in-2027/",
+      "topics": [
+        "Transportation",
+        "Parks & Open Space"
+      ],
+      "summary": "Palo Alto officials will consider several policy options at their Monday night meeting to address the proliferation of RV parking throughout the city, but an outright ban appears t"
+    },
+    {
+      "title": "3 dead in Los Altos home, police investigating",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-11",
+      "url": "https://padailypost.com/2026/12/11/3-dead-in-los-altos-police-investigating/",
+      "topics": [
+        "Crime, Policing, and Public Safety"
+      ],
+      "summary": "Three dead bodies were discovered inside a house at 1400 Ravenswood Drive in Los Altos, near Mountain View High School, police said. Police aren t identifying who they think lived "
+    },
+    {
+      "title": "Council considering a city-wide ban on RV parking",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-11",
+      "url": "https://padailypost.com/2026/12/11/council-considering-a-city-wide-ban-on-rv-parking/",
+      "topics": [
+        "Transportation",
+        "Parks & Open Space"
+      ],
+      "summary": "The Post originally printed this story on Dec. 4, but we re posting it online now since one of our competitors has re-worked it and is presenting it today as fresh [...]"
+    },
     {
       "title": "Stanford Terrace Inn plans win subdivision rights",
       "source": "Palo Alto Online",
@@ -7023,18 +6946,6 @@
         "Parks & Open Space"
       ],
       "summary": "BY DAVE PRICEDaily Post Editor If Palo Alto sues to stop a 39-story tower from going up in Menlo Park, it won’t be the first time in Mid-Peninsula history that [...]"
-    },
-    {
-      "title": "Menlo Park settles with another developer, will issue him a refund",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-08",
-      "url": "https://padailypost.com/2026/12/07/menlo-park-settles-with-another-developer-will-issue-him-a-refund/",
-      "topics": [
-        "Parks & Open Space",
-        "Arts & Culture",
-        "Budget & Taxes"
-      ],
-      "summary": "Read the lawsuit Read the settlement BY BRADEN CARTWRIGHTDaily Post Staff Writer The city of Menlo Park has settled a lawsuit with a developer who said the city’s fees for [...]"
     },
     {
       "title": "Tamarine to move into former Il Fornaio space in downtown Palo Alto",
