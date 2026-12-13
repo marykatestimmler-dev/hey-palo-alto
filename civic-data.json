@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T02:27:23.267Z",
+  "generatedAt": "2026-12-13T01:09:36.617Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-12",
-    "to": "2027-06-12"
+    "from": "2026-06-13",
+    "to": "2027-06-13"
   },
   "bodies": [
     {
@@ -30,11 +30,6 @@
     {
       "name": "Climate Action and Sustainability Committee",
       "slug": "climate-action-and-sustainability-committee",
-      "email": "city.clerk@PaloAlto.gov"
-    },
-    {
-      "name": "Climate Action and Sustainability Committee & Utilities Advisory Commission Joint",
-      "slug": "climate-action-and-sustainability-committee-and-utilities-advisory-commission-joint",
       "email": "city.clerk@PaloAlto.gov"
     },
     {
@@ -109,56 +104,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 3014,
-      "body": "Climate Action and Sustainability Committee & Utilities Advisory Commission Joint",
-      "bodySlug": "climate-action-and-sustainability-committee-and-utilities-advisory-commission-joint",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Climate Action and Sustainability Committee & Utilities Advisory Commission Joint Special Meeting",
-      "date": "2026-06-12",
-      "startTime": "14:00",
-      "videoId": "656Hka46Di4",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=19919",
-      "items": [
-        {
-          "num": "A",
-          "title": "Staff Comments",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "B",
-          "title": "Committee Member Comments and Announcements",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "1",
-          "title": "Feedback on Strategies for Community-Wide Electrification to Model for Future City Council Consideration; CEQA Status - Not a Project Late Packet Report Added, Staff Presentation",
-          "topics": [
-            "Climate & Utilities",
-            "Budget & Taxes"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "2",
-          "title": "Recommendation to Approve Design Guidelines for a Public Agency EV Charging Hub Grant Program. CEQA Status; Under CEQA Guidelines Section 15183, Projects Consistent with an Existing General or Comprehensive Plan do not Require Additional CEQA Review Late Packet Report Added, Staff Presentation",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
-    },
     {
       "id": 2840,
       "body": "City Council",
