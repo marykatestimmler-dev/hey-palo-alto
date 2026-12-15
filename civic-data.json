@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T00:53:02.371Z",
+  "generatedAt": "2026-12-15T06:36:40.746Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-14",
-    "to": "2027-06-14"
+    "from": "2026-06-15",
+    "to": "2027-06-15"
   },
   "bodies": [
     {
@@ -6300,7 +6300,7 @@
       "title": "City Council Special Meeting",
       "date": "2026-12-14",
       "startTime": "16:30",
-      "videoId": null,
+      "videoId": "dUTEunoR0pM",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=18815",
       "items": [
         {
@@ -6323,7 +6323,7 @@
         },
         {
           "num": "3",
-          "title": "CONFERENCE WITH CITY ATTORNEY-EXISTING LITIGATION; POTENTIAL LITIGATION Subject: Willow Project LLC v. City of Menlo Park et al., Case No. 26-CIV-07675 Authority: Government Code Sections 54956.9(d)(1) and 54956.9(d)(2) One Case",
+          "title": "CONFERENCE WITH CITY ATTORNEY-EXISTING LITIGATION; POTENTIAL LITIGATION Subject: Willow Project LLC v. City of Menlo Park et al., Case No. 26-CIV-07675 Authority: Government Code Sections 54956.9(d)(1) and 54956.9(d)(2) One Case Public Comment",
           "topics": [
             "Parks & Open Space"
           ],
@@ -6350,7 +6350,7 @@
         },
         {
           "num": "6",
-          "title": "QUASI-JUDICIAL. 250 Hamilton Avenue [26PLN-00229]. Appeal of a Director’s Approval of Two Tier 2 General Wireless Communication Facilities to Collocate New Antennas, Remote Radio Units (RRUs), Seven-Foot Fiberglass Pole Extensions and Associated Equipment on Existing City-Owned Wood Utility Poles in the Public Right-of-Way (ROW) Near 670 Guinda Street and 754 Homer Avenue. CEQA Status: Exempt Pursuant to California Environmental Quality Act (CEQA) Guideline Sections 15301 (Existing Facilities) and 15303 (Accessory/Small Structures). Zoning District: Not Applicable (Public ROW).",
+          "title": "QUASI-JUDICIAL. 250 Hamilton Avenue [26PLN-00229]. Appeal of a Director’s Approval of Two Tier 2 General Wireless Communication Facilities to Collocate New Antennas, Remote Radio Units (RRUs), Seven-Foot Fiberglass Pole Extensions and Associated Equipment on Existing City-Owned Wood Utility Poles in the Public Right-of-Way (ROW) Near 670 Guinda Street and 754 Homer Avenue. CEQA Status: Exempt Pursuant to California Environmental Quality Act (CEQA) Guideline Sections 15301 (Existing Facilities) and 15303 (Accessory/Small Structures). Zoning District: Not Applicable (Public ROW). Public Comment",
           "topics": [
             "Transportation",
             "Climate & Utilities",
@@ -6476,7 +6476,7 @@
         },
         {
           "num": "AA1",
-          "title": "Adoption of an Ordinance Amending Section 2.30.360 (Exemptions from Competitive Solicitation Requirements) of the Palo Alto Municipal Code to Establish a Limited Competitive Solicitation Exemption for Certain Wholesale Utility Commodity and Services Contracts, and Adoption of a Resolution Amending the City’s Energy Risk Management Policy to Establish Utilities Risk Oversight and Coordinating Committee Review of Such Transactions. CEQA – Not a Project New Item Added",
+          "title": "Adoption of an Ordinance Amending Section 2.30.360 (Exemptions from Competitive Solicitation Requirements) of the Palo Alto Municipal Code to Establish a Limited Competitive Solicitation Exemption for Certain Wholesale Utility Commodity and Services Contracts, and Adoption of a Resolution Amending the City’s Energy Risk Management Policy to Establish Utilities Risk Oversight and Coordinating Committee Review of Such Transactions. CEQA – Not a Project New Item Added, At Places Supplemental Report Added",
           "topics": [
             "Climate & Utilities",
             "Budget & Taxes"
@@ -6486,7 +6486,7 @@
         },
         {
           "num": "19",
-          "title": "Discussion Regarding a Report from the City’s Independent Police Auditor (IPA) on Automated License Plate Recognition (ALPR) Technology and Possible Direction to Amend or Terminate ALPR Contract with Flock Safety or Alternate Provider; CEQA – Not a Project",
+          "title": "Discussion Regarding a Report from the City’s Independent Police Auditor (IPA) on Automated License Plate Recognition (ALPR) Technology and Possible Direction to Amend or Terminate ALPR Contract with Flock Safety or Alternate Provider; CEQA – Not a Project Staff Presentation, Public Comment",
           "topics": [
             "Crime, Policing, and Public Safety",
             "Budget & Taxes"
@@ -6496,7 +6496,7 @@
         },
         {
           "num": "20",
-          "title": "Discussion and Potential Action Related to Oversized Vehicle Parking Restrictions; CEQA status - not a project/categorically exempt. Supplemental Report(s) Added",
+          "title": "Discussion and Potential Action Related to Oversized Vehicle Parking Restrictions; CEQA status - not a project/categorically exempt. Supplemental Report(s) Added, Staff Presentation, Public Comment",
           "topics": [
             "Transportation",
             "Parks & Open Space"
@@ -6560,7 +6560,7 @@
       "title": "Finance Committee Special Meeting",
       "date": "2026-12-15",
       "startTime": "14:00",
-      "videoId": null,
+      "videoId": "sGxgrt4AL7w",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20574",
       "items": [
         {
@@ -6601,7 +6601,7 @@
       "title": "Parks and Recreation Commission Special Meeting ",
       "date": "2026-12-15",
       "startTime": "19:00",
-      "videoId": null,
+      "videoId": "tKjpL0ADYJU",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20899",
       "items": [
         {
@@ -6677,7 +6677,7 @@
       "title": "Economic Development Committee Regular Meeting",
       "date": "2026-12-16",
       "startTime": "16:15",
-      "videoId": null,
+      "videoId": "MJCRle8K0bA",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=19991",
       "items": [
         {
@@ -6701,6 +6701,28 @@
       ]
     },
     {
+      "id": 3301,
+      "body": "Historic Resources Board",
+      "bodySlug": "historic-resources-board",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "Historic Resources Board Special Meeting",
+      "date": "2026-12-16",
+      "startTime": "18:00",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=21792",
+      "items": [
+        {
+          "num": "1",
+          "title": "Historic Resources Board Holiday Event with Palo Alto Preservation Community",
+          "topics": [
+            "Historic Preservation"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        }
+      ]
+    },
+    {
       "id": 3069,
       "body": "Architectural Review Board",
       "bodySlug": "architectural-review-board",
@@ -6708,7 +6730,7 @@
       "title": "Architectural Review Board Regular Meeting",
       "date": "2026-12-17",
       "startTime": "08:30",
-      "videoId": null,
+      "videoId": "ML7tfiKGfQs",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20284",
       "items": [
         {
@@ -6749,7 +6771,7 @@
       "title": "Public Art Commission Regular Meeting",
       "date": "2026-12-17",
       "startTime": "19:00",
-      "videoId": null,
+      "videoId": "JYTvtc0cSMk",
       "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20165",
       "items": [
         {
@@ -6810,6 +6832,38 @@
   ],
   "news": [
     {
+      "title": "Ex-Palo Alto superintendent alleges board member has been asking about him",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-15",
+      "url": "https://padailypost.com/2026/12/14/ex-palo-alto-superintendent-alleges-board-member-has-been-asking-about-him/",
+      "topics": [
+        "Arts & Culture"
+      ],
+      "summary": "Read the letter here BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto’s former superintendent has threatened to sue the school district because a board member allegedly violat"
+    },
+    {
+      "title": "Palo Alto City Council will fight 39-story skyscrapers",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-15",
+      "url": "https://padailypost.com/2026/12/14/palo-alto-city-council-will-fight-39-story-skyscrapers/",
+      "topics": [
+        "Parks & Open Space",
+        "Arts & Culture"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted unanimously tonight (Dec. 14) to initiate a lawsuit challenging Menlo Park’s anticipated approval of three "
+    },
+    {
+      "title": "Update in Los Altos murder-suicide: House was about to be foreclosed upon",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-14",
+      "url": "https://padailypost.com/2026/12/14/3-dead-in-los-altos-police-investigating/",
+      "topics": [
+        "Housing",
+        "Crime, Policing, and Public Safety"
+      ],
+      "summary": "Three dead bodies were discovered inside a house in an apparent murder-suicide at 1400 Ravenswood Drive in Los Altos, near Mountain View High School, police said. Police aren t ide"
+    },
+    {
       "title": "Palo Alto likely to ban RV parking on city streets in 2027",
       "source": "Palo Alto Online",
       "date": "2026-12-11",
@@ -6819,27 +6873,6 @@
         "Parks & Open Space"
       ],
       "summary": "Palo Alto officials will consider several policy options at their Monday night meeting to address the proliferation of RV parking throughout the city, but an outright ban appears t"
-    },
-    {
-      "title": "3 dead in Los Altos home, police investigating",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-11",
-      "url": "https://padailypost.com/2026/12/11/3-dead-in-los-altos-police-investigating/",
-      "topics": [
-        "Crime, Policing, and Public Safety"
-      ],
-      "summary": "Three dead bodies were discovered inside a house at 1400 Ravenswood Drive in Los Altos, near Mountain View High School, police said. Police aren t identifying who they think lived "
-    },
-    {
-      "title": "Council considering a city-wide ban on RV parking",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-11",
-      "url": "https://padailypost.com/2026/12/11/council-considering-a-city-wide-ban-on-rv-parking/",
-      "topics": [
-        "Transportation",
-        "Parks & Open Space"
-      ],
-      "summary": "The Post originally printed this story on Dec. 4, but we re posting it online now since one of our competitors has re-worked it and is presenting it today as fresh [...]"
     },
     {
       "title": "Stanford Terrace Inn plans win subdivision rights",
@@ -6870,27 +6903,6 @@
         "Arts & Culture"
       ],
       "summary": "When Chieri Abe was a student at Menlo College, she took the initiative to acquaint herself with alumna Frances Mann-Craik. “(Abe) walked up to me in the bookstore as brave as coul"
-    },
-    {
-      "title": "Council approves ‘radical’ new rules for backyard units",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-08",
-      "url": "https://padailypost.com/2026/12/08/council-approves-radical-new-rules-for-backyard-units/",
-      "topics": [
-        "Housing",
-        "Arts & Culture"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council has approved a “radical” change to residential neighborhoods, allowing homeowners to build up to five homes on pr"
-    },
-    {
-      "title": "Can Palo Alto sue a neighboring city to stop a development? It’s happened before",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-08",
-      "url": "https://padailypost.com/2026/12/08/can-palo-alto-sue-a-neighboring-city-to-stop-a-development-its-happened-before/",
-      "topics": [
-        "Parks & Open Space"
-      ],
-      "summary": "BY DAVE PRICEDaily Post Editor If Palo Alto sues to stop a 39-story tower from going up in Menlo Park, it won’t be the first time in Mid-Peninsula history that [...]"
     },
     {
       "title": "Tamarine to move into former Il Fornaio space in downtown Palo Alto",
