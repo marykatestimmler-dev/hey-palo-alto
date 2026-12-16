@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:19:09.920Z",
+  "generatedAt": "2026-12-16T19:27:28.306Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
@@ -104,18 +104,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 2816,
-      "body": "Finance Committee",
-      "bodySlug": "finance-committee",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Finance Committee Regular Meeting - CANCELED",
-      "date": "2026-06-16",
-      "startTime": "16:00",
-      "videoId": null,
-      "agendaUrl": null,
-      "items": []
-    },
     {
       "id": 2951,
       "body": "Architectural Review Board",
