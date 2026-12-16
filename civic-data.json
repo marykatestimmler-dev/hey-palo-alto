@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T06:36:40.746Z",
+  "generatedAt": "2026-12-16T04:19:09.920Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-15",
-    "to": "2027-06-15"
+    "from": "2026-06-16",
+    "to": "2027-06-16"
   },
   "bodies": [
     {
@@ -104,304 +104,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 2840,
-      "body": "City Council",
-      "bodySlug": "city-council",
-      "bodyEmail": "city.council@PaloAlto.gov",
-      "title": "City Council Regular Meeting",
-      "date": "2026-06-15",
-      "startTime": "17:30",
-      "videoId": "GMwh6c4IIZc",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=18739",
-      "items": [
-        {
-          "num": "1",
-          "title": "Proclamation Expressing Appreciation to Bill Gutoff Upon His Retirement",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "5:30 PM",
-          "elapsedSec": 0
-        },
-        {
-          "num": "2",
-          "title": "PUBLIC HEARING & PROPOSITION 218 HEARING: Finance Committee Recommends Adoption of Seven Resolutions: 1) Approving the Fiscal Year 2027 Water Utility Financial Forecast, Reserve Management Practices and Reserve Transfer, and Amending Water Rate Schedules W-1, W-2, W-3, W-4, and W-7; 2) Approving the Fiscal Year 2027 Wastewater Collection Utility Financial Forecast and Reserve Management Practices, and Amending Wastewater Collection Rate Schedules S-1, S-2, S-6 and S-7; 3) Amending Refuse Utility Rate Schedules R-1 and R-C; 4) Approving the Fiscal Year 2027 Electric Utility Financial Forecast and Reserve Transfer, Amending the Electric Reserve Management Practices and Electric Rate Schedules E-1, E-1 TOU, E-2, E-2-G, E-4, E-4-G, E-4 TOU, E-7, E-7-G, E-7 TOU, E-14, E-16, E-EEC-1, and E-NSE-1, and Directing the Use of Up To $225,000 in Renewable Energy Certificate Exchange Net Revenues in Fiscal Year 2027 to Reduce Electric Customers’ Photovoltaic Generation and Energy Storage System Installation Costs; 5) Approving the Fiscal Year 2027 Gas Utility Financial Forecast, Reserve Transfer, and General Fund Transfer, and Amending the Reserve Management Practices and Gas Rate Schedules G-1, G-2, and G-3; 6) Amending Utility Rate Schedules EDF-1, and EDF-2; 7) Amending Storm Water Utility Rate Schedule D-1; CEQA Status: Not a project under CEQA Guidelines Sections 15378(b)(4) and (5) and Exempt Under Section 15273(a) Staff Presentation",
-          "topics": [
-            "Climate & Utilities",
-            "Budget & Taxes"
-          ],
-          "schedTime": "6:20 PM",
-          "elapsedSec": 3000
-        },
-        {
-          "num": "3",
-          "title": "PUBLIC HEARING: Adoption of an Ordinance Adopting the Operating and Capital Budgets, Revised Table of Organization, and Municipal Fee Schedule for Fiscal Year 2027; Adoption of a Resolution Proposing the Appropriations Limit for Fiscal Year 2027 - State Law/ City Charter; Accept the Bi-Annual Actuarial Valuation Report of Palo Alto's Retiree Healthcare and Other Post-Employment Benefits (OPEB) as of June 30, 2025 and Approve Annual Actuarially Determined Contribution for Fiscal Years 2027 and 2028; Authorize the City Manager or their Designee to Negotiate and Execute a Memorandum of Understanding and Funding Agreement (or Lease Agreement Amendment) with the Palo Alto Museum to Provide Cost Sharing for Repairs to the Basement and Waterproofing in the Roth Building and Improvements to Heritage Park Drainage Supplemental Report Added, Staff Presentation",
-          "topics": [
-            "Climate & Utilities",
-            "Parks & Open Space",
-            "Historic Preservation",
-            "Arts & Culture",
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:05 PM",
-          "elapsedSec": 5700
-        },
-        {
-          "num": "4",
-          "title": "Approval of Minutes from June 1, 2026 Meeting",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "5",
-          "title": "Approve Submittal of the 2026 Annual Water Shortage Assessment Report; CEQA status: exempt.",
-          "topics": [
-            "Climate & Utilities"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "6",
-          "title": "Approve Conceptual Design for Alma Street-Charleston Road Railroad Crossing Near-Term Section 130 Safety Improvement Project – Direct Staff to Complete Final Design, Environmental Analysis, Project Specifications, and Engineering Cost Estimates based off of the Conceptual Design as Recommended by Rail Committee; CEQA status: Categorically Exempt under Section 15301-Class 1 minor alternations to existing facilities.",
-          "topics": [
-            "Transportation",
-            "Crime, Policing, and Public Safety",
-            "Parks & Open Space"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "7",
-          "title": "Adoption of a Resolution Authorizing the City Manager to Submit the City’s Prohousing Designation Program Application to the California Department of Housing and Community Development. CEQA Status: Not a Project.",
-          "topics": [
-            "Housing",
-            "Arts & Culture"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "8",
-          "title": "Adoption of Amended Salary Schedules for Service Employees‘ International Union, Utilities Management and Professional Association of Palo Alto, International Association of Fire Fighters, and Unrepresented Management and Professional Employees and Limited Hourly groups; and Adoption of Side letters for the International Association of Fire Fighters, Fire Chiefs‘ Association, and Palo Alto Police Officers‘ Association and Amendments to the FY 2027 Table of Organization to Reclassify 1.0 Economic Development Manager and 1.0 Treasury Manager - CEQA Status - Not A Project.",
-          "topics": [
-            "Climate & Utilities",
-            "Crime, Policing, and Public Safety",
-            "Downtown & Business"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "9",
-          "title": "Approval of Construction Contract Number C26197272 with O’Grady Paving, Inc. in the Amount of $3,802,573 for the Fiscal Year 2026 Street Resurfacing Project, Capital Improvement Program Projects PE-86070, PO-12001, PG-06001, PO-11001, and OS-09001; and Authorization for the City Manager or Their Designee to Execute Change Orders in an Amount Not-to-Exceed $910,258 for Related, Additional but Unforeseen Work Which May Develop During the Project; CEQA Status – Exempt under CEQA Guidelines Section 15301(c)",
-          "topics": [
-            "Transportation",
-            "Parks & Open Space",
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "10",
-          "title": "Approval of Amendment Number 1 to Purchase Order C26195416 with Carahsoft in the Amount of $375,246 for Additional SAP Business Data Cloud Capacity Units and Related Non-Productive Memory Extension; CEQA Status - Not a Project",
-          "topics": [
-            "Budget & Taxes",
-            "Downtown & Business"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "11",
-          "title": "Approval of a First Amendment to Lease With 1900 Embarcadero Property Owner, LP, to Continue Occupying an Approximate 5,469 Square Foot Portion of the Office Building at 1900 Embarcadero Road, Through June 30, 2031, at a Total Base Rent of $1,306,605; CEQA Status – Exempt under CEQA Guidelines Section 15301",
-          "topics": [
-            "Housing"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "12",
-          "title": "Approval of Amendment No. 4 to Contract Number C23184827 with Nomad Transit, LLC (Via) in the Amount of $152,000 for a total not to exceed $5,053,550 to Extend the City of Palo Alto On-Demand Transit Service for Four Months through October 31, 2026; Approval of Amendment No. 3 to extend the Cost Sharing Agreement with Stanford University to Partially Fund Palo Alto Link Service up to $200,000 in FY 2027 through October 31, 2026; and Approval of a three-year Contract with the Palo Alto Transportation Management Association (PATMA), in the Amount of $500,000; CEQA status – not a project.",
-          "topics": [
-            "Transportation",
-            "Arts & Culture",
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "13",
-          "title": "Approval of Contract Amendment Number 5 to Contract S20178065 with OIR Group, in the Amount of $40,000 and for a one-year extension to continue Independent Police Auditing Services in Palo Alto. CEQA Status – Not a Project.",
-          "topics": [
-            "Crime, Policing, and Public Safety",
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "14",
-          "title": "Approval of Professional Services Contract Number C26195541 with HDA Architects, Inc. in an Amount Not-to-Exceed $221,650 to Provide Architectural Design Services for the Animal Shelter Renovation – Capital Improvement Program Project PE-19002; CEQA Status – Exempt under CEQA Guidelines Section 15301(e)",
-          "topics": [
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "15",
-          "title": "Approval of Professional Services Contract Number C26196545 with Michael Baker International (MBI) for $116,000 in FY 2027 and a Not-to Exceed Amount of $464,000 to Provide Administration and Consulting Services for the City’s Community Development Block Grant (CDBG) Program for a Term of Four-Years Through June 2030. CEQA Status: Exempt in Accordance with CEQA Guidelines Section 15061(b)(3).",
-          "topics": [
-            "Budget & Taxes"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "16",
-          "title": "PUBLIC HEARING / QUASI-JUDICIAL. 929 Laurel Glenn Dr [25PLN-00005]: Adoption of a Record of Land Use Action Approving a Major Site and Design Application for the Construction of a New 6,581-Square-Foot Single-Family Residence and Associated Site Improvements on a Vacant 4.23-Acre Site. CEQA Status: Exempt Per CEQA Guidelines Section 15303. Zoning District: Open Space (OS).",
-          "topics": [
-            "Parks & Open Space"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "17",
-          "title": "QUASI-JUDICIAL. Approval of a Record of Land Use Action to Add the Property Located at 855 Hamilton Avenue to the City’s Historic Resources Inventory as a Category 2 Resource Based on Owner Interest Identified Through the 2023 Reconnaissance Survey. CEQA Status: Not a Project.",
-          "topics": [
-            "Historic Preservation"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "18",
-          "title": "QUASI-JUDICIAL. 3200 Park/340 Portage: Final Map and Street Naming [26PLN-00009]: Request for a Final Map to Subdivide One Existing 3.92-Acre Parcel for Condominium Purposes, Consistent with the Approved Development Agreement, and to Name the New Private Streets. Zone District: PC 5597. CEQA Status: Council Adopted Resolution 10123 Certifying the EIR for the Project on September 12, 2023 (SCH # 2021120444). Item Removed Off Agenda",
-          "topics": [
-            "Transportation",
-            "Parks & Open Space"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "19",
-          "title": "FIRST READ: Adopt an Ordinance to Amend College Terrace Residential Preferential Parking Program Fixed Permit Terms, Sale and Grace Periods in PAMC 10.46.060; CEQA status: categorically exempt.",
-          "topics": [
-            "Housing",
-            "Transportation",
-            "Parks & Open Space"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "20",
-          "title": "FIRST READING: Adoption of an Ordinance to Amend Palo Alto Municipal Code Title 18 (Zoning) Section 18.18.120 (Noncomplying Uses and Facilities) to Allow Existing Floor Area to be Replaced in New Buildings Without Increasing the Degree of Existing Non-Compliance as Recommended by the Economic Development Committee. CEQA Status: Exempt from CEQA per Section 15061(b)(3) (Common Sense Exemption).",
-          "topics": [
-            "Downtown & Business"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "21",
-          "title": "FIRST READING: Adoption of an Ordinance to Amend Various Sections of Title 16 (Building Regulations) and Title 18 (Zoning) of the Palo Alto Municipal Code to Implement Retail Vitality Policies in the Comprehensive Plan, Including Changes to the Zoning Map for Parcels Zoned CN(GF) as Recommended by the Economic Development Committee. CEQA Status: The Ordinance is Consistent with and Represents Implementation of Adopted Policies in the Comprehensive Plan, for Which an Environmental Impact Report (Comprehensive Plan EIR) was Certified on February 5, 2016.",
-          "topics": [
-            "Downtown & Business"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "22",
-          "title": "SECOND READING: Ordinance of the Council of the City of Palo Alto Amending the Sign Code (PAMC section 16.20.160) to Allow Certain Signs in Conjunction with Parklets (FIRST READING: June 1, 2025; PASSED: 6-1, Lu no)",
-          "topics": [
-            "Transportation",
-            "Parks & Open Space"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "23",
-          "title": "SECOND READING and Adoption of Temporary Ordinances Implementing Senate Bill (SB) 79, and Introduction and Adoption of Interim Urgency Ordinances Excluding Certain Historic Resource Sites and Transit-Oriented Development (TOD) Eligible Sites from Government Code Section 65912.157 and Authorizing Corresponding Zoning Map Updates. CEQA Status: Exempt Under Government Code Section 65912.160(c)(2). Supplemental Report Added, Public Comment a. SECOND READING and Adoption of Temporary Ordinances Implementing SB 79 (Staff Recommendations 1 & 2) b. Introduction and Adoption of Interim Urgency Ordinances Excluding Certain Historic Resource Sites from Government Code Section 65912.157 (Staff Recommendation 3) c. Introduction and Adoption of Interim Urgency Ordinances Excluding Certain Transit-Oriented Development (TOD) Eligible Sites from Government Code Section 65912.157 (Staff Recommendation 4)",
-          "topics": [
-            "Housing",
-            "Transportation",
-            "Historic Preservation"
-          ],
-          "schedTime": "7:50 PM",
-          "elapsedSec": 8400
-        },
-        {
-          "num": "AA1",
-          "title": "CONFERENCE WITH LEGAL COUNSEL—POTENTIAL LITIGATION (one case) Subject: Initiation of litigation in one case Authority: Government Code Section 54956.9(d)(4) New Item Added",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "8:20 PM",
-          "elapsedSec": 10200
-        },
-        {
-          "num": "24",
-          "title": "Adopt a Resolution Approving the 2026 Bicycle and Pedestrian Transportation Plan (BPTP); CEQA Status: Exempt Pursuant to Public Resources Code Section 21080.20. Public Comment, Staff Presentation",
-          "topics": [
-            "Transportation"
-          ],
-          "schedTime": "8:40 PM",
-          "elapsedSec": 11400
-        },
-        {
-          "num": "A",
-          "title": "Third Quarter Fiscal Year 2026 Financial Status Report",
-          "topics": [
-            "Arts & Culture",
-            "Budget & Taxes"
-          ],
-          "schedTime": "8:40 PM",
-          "elapsedSec": 11400
-        },
-        {
-          "num": "B",
-          "title": "Independent Police Auditor's (IPA) Report of Review of Investigations as of November 2025 and Police Department Use of Force Report for June 1, 2025 – November 30, 2025",
-          "topics": [
-            "Crime, Policing, and Public Safety",
-            "Arts & Culture"
-          ],
-          "schedTime": "8:40 PM",
-          "elapsedSec": 11400
-        },
-        {
-          "num": "C",
-          "title": "Semiannual Update on the Status of Capital Improvement Program Projects; CEQA Status – Not a Project",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": "8:40 PM",
-          "elapsedSec": 11400
-        },
-        {
-          "num": "D",
-          "title": "City of Palo Alto's Energy Risk Management Report for the first half of Fiscal Year 2026 (July 1, 2025 - December 31, 2025) CEQA Status – Not a Project",
-          "topics": [
-            "Climate & Utilities"
-          ],
-          "schedTime": "8:40 PM",
-          "elapsedSec": 11400
-        }
-      ]
-    },
     {
       "id": 2816,
       "body": "Finance Committee",
@@ -6574,7 +6276,7 @@
         },
         {
           "num": "2",
-          "title": "Discussion and Update on the Fiscal Year 2028 Preliminary Utilities Financial Forecast and Rate Projections",
+          "title": "Discussion and Update on the Fiscal Year 2028 Preliminary Utilities Financial Forecast and Rate Projections Staff Presentation",
           "topics": [
             "Climate & Utilities",
             "Budget & Taxes"
@@ -6624,7 +6326,7 @@
         },
         {
           "num": "3",
-          "title": "Department Report – 20 minutes",
+          "title": "Department Report – 20 minutes - Staff Presentation",
           "topics": [
             "Arts & Culture"
           ],
@@ -6642,7 +6344,7 @@
         },
         {
           "num": "5",
-          "title": "2026 Annual Aquatics Performance Update by Team Sheeper, Inc. - 45 minutes",
+          "title": "2026 Annual Aquatics Performance Update by Team Sheeper, Inc. - 45 minutes – Staff Presentation",
           "topics": [
             "Other"
           ],
@@ -6651,7 +6353,7 @@
         },
         {
           "num": "6",
-          "title": "Proposed Recreation Division 2027 Special Events Calendar – 45 minutes",
+          "title": "Proposed Recreation Division 2027 Special Events Calendar – 45 minutes – Staff Presentation",
           "topics": [
             "Parks & Open Space"
           ],
@@ -6832,6 +6534,39 @@
   ],
   "news": [
     {
+      "title": "Sovereign Cocktail Bar opens in downtown Palo Alto",
+      "source": "Palo Alto Online",
+      "date": "2026-12-15",
+      "url": "https://www.paloaltoonline.com/palo-alto/2026/12/15/sovereign-cocktail-bar-opens-in-downtown-palo-alto/",
+      "topics": [
+        "Arts & Culture",
+        "Downtown & Business"
+      ],
+      "summary": "From a clarified mango lassi to a pomegranate martini, a bevy of libations awaits at downtown Palo Alto’s newest cocktail bar. The post Sovereign Cocktail Bar opens in downtown Pal"
+    },
+    {
+      "title": "Palo Alto bans RVs citywide",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-15",
+      "url": "https://padailypost.com/2026/12/15/palo-alto-bans-rvs-citywide/",
+      "topics": [
+        "Parks & Open Space",
+        "Arts & Culture"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted unanimously tonight (Dec. 14) to ban RVs throughout the city while opening more space for them to park at ["
+    },
+    {
+      "title": "Palo Alto drops controversial license plate camera company",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-15",
+      "url": "https://padailypost.com/2026/12/14/palo-alto-drops-controversial-license-plate-camera-company/",
+      "topics": [
+        "Crime, Policing, and Public Safety",
+        "Arts & Culture"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted tonight (Dec. 14) to ditch Flock Safety, the controversial company that sells license plate-reading cameras"
+    },
+    {
       "title": "Ex-Palo Alto superintendent alleges board member has been asking about him",
       "source": "Palo Alto Daily Post",
       "date": "2026-12-15",
@@ -6851,17 +6586,6 @@
         "Arts & Culture"
       ],
       "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted unanimously tonight (Dec. 14) to initiate a lawsuit challenging Menlo Park’s anticipated approval of three "
-    },
-    {
-      "title": "Update in Los Altos murder-suicide: House was about to be foreclosed upon",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-14",
-      "url": "https://padailypost.com/2026/12/14/3-dead-in-los-altos-police-investigating/",
-      "topics": [
-        "Housing",
-        "Crime, Policing, and Public Safety"
-      ],
-      "summary": "Three dead bodies were discovered inside a house in an apparent murder-suicide at 1400 Ravenswood Drive in Los Altos, near Mountain View High School, police said. Police aren t ide"
     },
     {
       "title": "Palo Alto likely to ban RV parking on city streets in 2027",
@@ -7010,26 +6734,6 @@
         "Budget & Taxes"
       ],
       "summary": "Jessica Torres is set to open Ambia Coffee, specializing in creative sourdough flavors as well as other baked goods made with sourdough culture, in the former Hotel California spac"
-    },
-    {
-      "title": "Rice & Dice Board Game Cafe pivots, now opening in Sunnyvale",
-      "source": "Palo Alto Online",
-      "date": "2026-11-18",
-      "url": "https://www.paloaltoonline.com/mountain-view/2026/11/18/rice-dice-board-game-cafe-pivots-now-opening-in-sunnyvale/",
-      "topics": [
-        "Budget & Taxes"
-      ],
-      "summary": "Choose from hundreds of board games, sip on Filipino rice coffee and snack on rice paper bagels at a new board game cafe expected to open in Sunnyvale in April. The post Rice Dice "
-    },
-    {
-      "title": "Palo Alto sees housing surge as state laws, local policies take effect",
-      "source": "Palo Alto Online",
-      "date": "2026-11-12",
-      "url": "https://www.paloaltoonline.com/housing/2026/11/12/palo-alto-sees-housing-surge-as-state-laws-local-policies-take-effect/",
-      "topics": [
-        "Housing"
-      ],
-      "summary": "Fueled by state laws and local zoning reforms, Palo Alto has seen a surge of housing development, with more than 3,000 units now in the city's pipeline. The post Palo Alto sees hou"
     },
     {
       "title": "New housing project bolsters city’s vision for future of San Antonio",
