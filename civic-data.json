@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T19:27:28.306Z",
+  "generatedAt": "2026-12-17T15:48:53.908Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-16",
-    "to": "2027-06-16"
+    "from": "2026-06-17",
+    "to": "2027-06-17"
   },
   "bodies": [
     {
@@ -6372,7 +6372,7 @@
       "items": [
         {
           "num": "1",
-          "title": "Recommend the City Council Approve a Capacity Reservation Agreement Structure and Reservation Charge, within Staff’s Existing Framework for Managing Electric System Capacity Requests; CEQA Status - Not a Project.",
+          "title": "Recommend the City Council Approve a Capacity Reservation Agreement Structure and Reservation Charge, within Staff’s Existing Framework for Managing Electric System Capacity Requests; CEQA Status - Not a Project. Staff Presentation",
           "topics": [
             "Climate & Utilities"
           ],
@@ -6381,7 +6381,7 @@
         },
         {
           "num": "2",
-          "title": "Economic Development Activity Report for December 2026 and Discussion on 2027 Economic Development Priorities; CEQA – Not a Project. Supplemental Report Added",
+          "title": "Economic Development Activity Report for December 2026 and Discussion on 2027 Economic Development Priorities; CEQA – Not a Project. Supplemental Report Added, Staff Presentation",
           "topics": [
             "Downtown & Business"
           ],
@@ -6521,6 +6521,18 @@
     }
   ],
   "news": [
+    {
+      "title": "Acid and AI scientists: Neighbors raise safety concerns over Menlo Park startup lab",
+      "source": "Palo Alto Online",
+      "date": "2026-12-16",
+      "url": "https://www.paloaltoonline.com/technology/2026/12/16/acid-and-ai-scientists-neighbors-raise-safety-concerns-over-menlo-park-startup-lab/",
+      "topics": [
+        "Crime, Policing, and Public Safety",
+        "Parks & Open Space",
+        "Arts & Culture"
+      ],
+      "summary": "AI scientists, hazardous materials and rapid growth are a combination raising red flags for some residents of Menlo Park’s Suburban Park neighborhood, which is located near a compa"
+    },
     {
       "title": "Sovereign Cocktail Bar opens in downtown Palo Alto",
       "source": "Palo Alto Online",
@@ -6712,16 +6724,6 @@
         "Arts & Culture"
       ],
       "summary": "In the race to power artificial intelligence, NASA is floating the idea of leasing land at Moffett Field for a large-scale data center development, although few details about the p"
-    },
-    {
-      "title": "Longtime Terún employee to open Ambia Coffee on Cal Ave in Palo Alto",
-      "source": "Palo Alto Online",
-      "date": "2026-11-19",
-      "url": "https://www.paloaltoonline.com/palo-alto/2026/11/19/longtime-terun-employee-to-open-ambia-coffee-on-cal-ave-in-palo-alto/",
-      "topics": [
-        "Budget & Taxes"
-      ],
-      "summary": "Jessica Torres is set to open Ambia Coffee, specializing in creative sourdough flavors as well as other baked goods made with sourdough culture, in the former Hotel California spac"
     },
     {
       "title": "New housing project bolsters city’s vision for future of San Antonio",
