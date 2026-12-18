@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T15:48:53.908Z",
+  "generatedAt": "2026-12-18T15:46:27.698Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-17",
-    "to": "2027-06-17"
+    "from": "2026-06-18",
+    "to": "2027-06-18"
   },
   "bodies": [
     {
@@ -104,99 +104,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 2951,
-      "body": "Architectural Review Board",
-      "bodySlug": "architectural-review-board",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Architectural Review Board Regular Meeting - CANCELED",
-      "date": "2026-06-18",
-      "startTime": "08:30",
-      "videoId": null,
-      "agendaUrl": null,
-      "items": []
-    },
-    {
-      "id": 3070,
-      "body": "Public Art Commission",
-      "bodySlug": "public-art-commission",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Public Art Commission Regular Meeting",
-      "date": "2026-06-18",
-      "startTime": "19:00",
-      "videoId": "jFFtKHTfFbk",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20291",
-      "items": [
-        {
-          "num": "1",
-          "title": "April 16, 2026 PAC Regular Meeting Minutes",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "2",
-          "title": "Public Art in Private Development - Initial review of a public art in private development associated with the 762 San Antonio Road development project. Presentation by project developer Gary Johnson of Acclaim Properties.",
-          "topics": [
-            "Arts & Culture"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "3",
-          "title": "Sherman Ave Parking Garage Temporary Mural - Approval of conceptual design of temporary mural by artist Phillip Hua for the façade wall of the Sherman Ave Parking Garage",
-          "topics": [
-            "Transportation",
-            "Parks & Open Space",
-            "Arts & Culture"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "4",
-          "title": "University Avenue Underpass Mural – Staff presentation on an opportunity to integrate artwork at the University Avenue underpass and give feedback to staff regarding the launch of the project, and staff recommendation that the Commission approve the allocation of funds in the amount of up to $65,000 for the mural project.",
-          "topics": [
-            "Climate & Utilities",
-            "Arts & Culture",
-            "Budget & Taxes",
-            "Downtown & Business"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "5",
-          "title": "Approval of Promised Gift of Artwork – Approval of promised gift of artwork by Viola Frey by a private donor into the permanent collection of public art.",
-          "topics": [
-            "Arts & Culture"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "6",
-          "title": "Acceptance of Gift of Artwork – Approval of gift of artwork by artist Richard Shaw into the permanent collection of public art.",
-          "topics": [
-            "Arts & Culture"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "A",
-          "title": "Public Comments",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
-    },
     {
       "id": 2990,
       "body": "Parks and Recreation Commission",
