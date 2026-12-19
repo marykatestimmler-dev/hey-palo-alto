@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T15:46:27.698Z",
+  "generatedAt": "2026-12-19T14:59:17.115Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-18",
-    "to": "2027-06-18"
+    "from": "2026-06-19",
+    "to": "2027-06-19"
   },
   "bodies": [
     {
@@ -6428,6 +6428,17 @@
     }
   ],
   "news": [
+    {
+      "title": "Arwa Yemeni Coffee expands to downtown Redwood City",
+      "source": "Palo Alto Online",
+      "date": "2026-12-19",
+      "url": "https://www.paloaltoonline.com/redwood-city/2026/12/18/arwa-yemeni-coffee-expands-to-downtown-redwood-city/",
+      "topics": [
+        "Budget & Taxes",
+        "Downtown & Business"
+      ],
+      "summary": "Another late-night Yemeni coffee shop is brewing in downtown Redwood City. About a year after Sana’a Cafe opened on Broadway, Arwa Yemeni Coffee is soft opening Saturday in the for"
+    },
     {
       "title": "Acid and AI scientists: Neighbors raise safety concerns over Menlo Park startup lab",
       "source": "Palo Alto Online",
