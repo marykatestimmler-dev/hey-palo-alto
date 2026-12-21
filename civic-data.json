@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T15:15:06.123Z",
+  "generatedAt": "2026-12-21T18:56:12.528Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-20",
-    "to": "2027-06-20"
+    "from": "2026-06-21",
+    "to": "2027-06-21"
   },
   "bodies": [
     {
@@ -6428,6 +6428,17 @@
     }
   ],
   "news": [
+    {
+      "title": "Asian convenience store Liliko to open in downtown Menlo Park",
+      "source": "Palo Alto Online",
+      "date": "2026-12-21",
+      "url": "https://www.paloaltoonline.com/menlo-park/2026/12/21/asian-convenience-store-liliko-to-open-in-downtown-menlo-park/",
+      "topics": [
+        "Parks & Open Space",
+        "Downtown & Business"
+      ],
+      "summary": "From ready-to-eat onigiri to packaged Buldak noodles, a new Asian convenience store aims to offer a Japanese 7-Eleven experience to downtown Menlo Park. The post Asian convenience "
+    },
     {
       "title": "Arwa Yemeni Coffee expands to downtown Redwood City",
       "source": "Palo Alto Online",
