@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T18:56:12.528Z",
+  "generatedAt": "2026-12-22T16:44:41.901Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-21",
-    "to": "2027-06-21"
+    "from": "2026-06-22",
+    "to": "2027-06-22"
   },
   "bodies": [
     {
@@ -6429,6 +6429,16 @@
   ],
   "news": [
     {
+      "title": "Palo Alto mayor sends letter to Treasury Secretary",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-22",
+      "url": "https://padailypost.com/2026/12/21/palo-alto-mayor-sends-letter-to-treasury-secretary/",
+      "topics": [
+        "Arts & Culture"
+      ],
+      "summary": "Read the letter. BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto’s mayor has sent a letter to the U.S. Department of Treasury calling for a federal investigation into the Rus"
+    },
+    {
       "title": "Asian convenience store Liliko to open in downtown Menlo Park",
       "source": "Palo Alto Online",
       "date": "2026-12-21",
@@ -6438,6 +6448,28 @@
         "Downtown & Business"
       ],
       "summary": "From ready-to-eat onigiri to packaged Buldak noodles, a new Asian convenience store aims to offer a Japanese 7-Eleven experience to downtown Menlo Park. The post Asian convenience "
+    },
+    {
+      "title": "New school board member wants to change the name of Cubberley",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-21",
+      "url": "https://padailypost.com/2026/12/21/new-school-board-member-wants-to-change-the-name-of-cubberley/",
+      "topics": [
+        "Arts & Culture"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer A new Palo Alto school board member wants to rename the Cubberley Community Center — reopening a debate from a decade ago. Board member "
+    },
+    {
+      "title": "Board members who opposed last school parcel tax propose a new idea",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-21",
+      "url": "https://padailypost.com/2026/12/21/board-members-who-opposed-last-school-parcel-tax-propose-a-new-idea/",
+      "topics": [
+        "Housing",
+        "Arts & Culture",
+        "Budget & Taxes"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Two former Palo Alto school board members who successfully opposed the district’s last parcel tax are willing to work with current board"
     },
     {
       "title": "Arwa Yemeni Coffee expands to downtown Redwood City",
@@ -6483,38 +6515,6 @@
         "Arts & Culture"
       ],
       "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted unanimously tonight (Dec. 14) to ban RVs throughout the city while opening more space for them to park at ["
-    },
-    {
-      "title": "Palo Alto drops controversial license plate camera company",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-15",
-      "url": "https://padailypost.com/2026/12/14/palo-alto-drops-controversial-license-plate-camera-company/",
-      "topics": [
-        "Crime, Policing, and Public Safety",
-        "Arts & Culture"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted tonight (Dec. 14) to ditch Flock Safety, the controversial company that sells license plate-reading cameras"
-    },
-    {
-      "title": "Ex-Palo Alto superintendent alleges board member has been asking about him",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-15",
-      "url": "https://padailypost.com/2026/12/14/ex-palo-alto-superintendent-alleges-board-member-has-been-asking-about-him/",
-      "topics": [
-        "Arts & Culture"
-      ],
-      "summary": "Read the letter here BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto’s former superintendent has threatened to sue the school district because a board member allegedly violat"
-    },
-    {
-      "title": "Palo Alto City Council will fight 39-story skyscrapers",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-15",
-      "url": "https://padailypost.com/2026/12/14/palo-alto-city-council-will-fight-39-story-skyscrapers/",
-      "topics": [
-        "Parks & Open Space",
-        "Arts & Culture"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted unanimously tonight (Dec. 14) to initiate a lawsuit challenging Menlo Park’s anticipated approval of three "
     },
     {
       "title": "Palo Alto likely to ban RV parking on city streets in 2027",
