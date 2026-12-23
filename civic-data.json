@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T16:44:41.901Z",
+  "generatedAt": "2026-12-23T16:37:14.243Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-22",
-    "to": "2027-06-22"
+    "from": "2026-06-23",
+    "to": "2027-06-23"
   },
   "bodies": [
     {
@@ -104,82 +104,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 2990,
-      "body": "Parks and Recreation Commission",
-      "bodySlug": "parks-and-recreation-commission",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Parks and Recreation Commission Regular Meeting",
-      "date": "2026-06-23",
-      "startTime": "19:00",
-      "videoId": "sEfQEEeXLbs",
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=19759",
-      "items": [
-        {
-          "num": "1",
-          "title": "Approval of Minutes from April 28, 2026, and May 26, 2026",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "2",
-          "title": "Recommend Adoption of a Park Dedication Ordinance to Dedicate a Portion of the Measure E site as Parkland. CEQA status – exempt under CEQA regulation 15601(b)(3) – 60 minutes – Staff Presentation",
-          "topics": [
-            "Parks & Open Space"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "3",
-          "title": "Study Session to Review Financial Feasibility Study Update for Driving Range Expansion at Baylands Golf Links – 60 minutes – Staff Presentation",
-          "topics": [
-            "Budget & Taxes"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "4",
-          "title": "Council Liaison Report – 5 minutes",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "5",
-          "title": "Department Report – 20 minutes – Staff Presentation",
-          "topics": [
-            "Arts & Culture"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "6",
-          "title": "Ad Hoc Committees and Liaison Updates (Discussion) – 15 minutes",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        },
-        {
-          "num": "A",
-          "title": "Public Comments",
-          "topics": [
-            "Other"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
-    },
     {
       "id": 3074,
       "body": "Planning & Transportation Commission",
@@ -6429,6 +6353,29 @@
   ],
   "news": [
     {
+      "title": "Man who punched student at Caltrain station will be out of jail in 11 months",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-23",
+      "url": "https://padailypost.com/2026/12/23/man-who-punched-student-at-caltrain-station-will-be-out-of-jail-in-11-months/",
+      "topics": [
+        "Transportation",
+        "Arts & Culture",
+        "Downtown & Business"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer A man who threw a hospital gown over a high schooler s head and then punched him in the eye at the downtown Palo Alto [...]"
+    },
+    {
+      "title": "Palo Alto mayor urges Treasury review of Menlo Park skyscraper project and its Russian backer",
+      "source": "Palo Alto Online",
+      "date": "2026-12-22",
+      "url": "https://www.paloaltoonline.com/news/2026/12/22/palo-alto-mayor-urges-treasury-review-of-menlo-park-skyscraper-projects-russian-backer/",
+      "topics": [
+        "Parks & Open Space",
+        "Budget & Taxes"
+      ],
+      "summary": "Palo Alto Mayor Vicki Veenker asked the U.S. Treasury for an immediate review of the funding behind 80 Willow Road, the towering Menlo Park high-rise development that borders Palo "
+    },
+    {
       "title": "Palo Alto mayor sends letter to Treasury Secretary",
       "source": "Palo Alto Daily Post",
       "date": "2026-12-22",
@@ -6504,17 +6451,6 @@
         "Downtown & Business"
       ],
       "summary": "From a clarified mango lassi to a pomegranate martini, a bevy of libations awaits at downtown Palo Alto’s newest cocktail bar. The post Sovereign Cocktail Bar opens in downtown Pal"
-    },
-    {
-      "title": "Palo Alto bans RVs citywide",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-15",
-      "url": "https://padailypost.com/2026/12/15/palo-alto-bans-rvs-citywide/",
-      "topics": [
-        "Parks & Open Space",
-        "Arts & Culture"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto City Council voted unanimously tonight (Dec. 14) to ban RVs throughout the city while opening more space for them to park at ["
     },
     {
       "title": "Palo Alto likely to ban RV parking on city streets in 2027",
