@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T16:37:14.243Z",
+  "generatedAt": "2026-12-24T16:30:00.276Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-23",
-    "to": "2027-06-23"
+    "from": "2026-06-24",
+    "to": "2027-06-24"
   },
   "bodies": [
     {
@@ -104,18 +104,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 3074,
-      "body": "Planning & Transportation Commission",
-      "bodySlug": "planning-and-transportation-commission",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Planning & Transportation Commission Regular Meeting - CANCELED",
-      "date": "2026-06-24",
-      "startTime": "18:00",
-      "videoId": null,
-      "agendaUrl": null,
-      "items": []
-    },
     {
       "id": 2800,
       "body": "City Schools Liaison Committee",
@@ -6349,9 +6337,147 @@
       "videoId": null,
       "agendaUrl": null,
       "items": []
+    },
+    {
+      "id": 3177,
+      "body": "City Council",
+      "bodySlug": "city-council",
+      "bodyEmail": "city.council@PaloAlto.gov",
+      "title": "City Council Regular Meeting - Reorganization",
+      "date": "2027-01-04",
+      "startTime": "17:30",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20990",
+      "items": [
+        {
+          "num": "1",
+          "title": "Adoption of a Resolution Expressing Appreciation for Outstanding Public Service to Julie Lythcott-Haims as Councilmember",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "2",
+          "title": "Adoption of a Resolution Expressing Appreciation for Outstanding Public Service to Vicki Veenker as 2026 Mayor",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "3",
+          "title": "Election of the 2027 Mayor",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "4",
+          "title": "Election of the 2027 Vice Mayor",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        }
+      ]
+    },
+    {
+      "id": 3119,
+      "body": "Utilities Advisory Commission",
+      "bodySlug": "utilities-advisory-commission",
+      "bodyEmail": "city.clerk@PaloAlto.gov",
+      "title": "Utilities Advisory Commission Regular Meeting",
+      "date": "2027-01-06",
+      "startTime": "18:00",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20619",
+      "items": [
+        {
+          "num": "1",
+          "title": "Approval of the Minutes of the Utilities Advisory Commission Meeting Held on November 4, 2026",
+          "topics": [
+            "Climate & Utilities"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "2",
+          "title": "Draft 2027 Utilities Legislative Policy Guidelines and Update on 2026 State and Federal Legislative and Regulatory Activity (ACTION: 6:30PM – 6:45PM) Staff Presentation",
+          "topics": [
+            "Climate & Utilities"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "3",
+          "title": "Discussion of Modeling Results for the Gas Utility Transition Study; CEQA Status - Not a Project (DISCUSSION: 6:45PM – 7:30PM) Staff Presentation",
+          "topics": [
+            "Transportation",
+            "Climate & Utilities"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "4",
+          "title": "Palo Alto Fiber Enterprise Business Plan Framework and Fiber Performance Metrics (DISCUSSION: 7:30PM – 8:15PM) Staff Presentation",
+          "topics": [
+            "Downtown & Business"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "5",
+          "title": "Discussion of the City Council-Adopted Ordinance Amending Section 2.30.360 (Exemptions from Competitive Solicitation Requirements) of the Palo Alto Municipal Code to Establish a Limited Competitive Solicitation Exemption for Certain Wholesale Utility Commodity and Services Contracts. CEQA – Not a Project (DISCUSSION: 8:15PM – 8:45PM) Staff Presentation",
+          "topics": [
+            "Climate & Utilities",
+            "Budget & Taxes"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "A",
+          "title": "Informational Report on the Annual Review of the City’s Renewable Procurement Plan, Renewable Portfolio Standard Compliance, and Carbon Neutral Electric Supplies for 2025",
+          "topics": [
+            "Climate & Utilities"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        },
+        {
+          "num": "B",
+          "title": "Public Comments",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": null,
+          "elapsedSec": null
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "Elizabeth Herndon, Midtown fixture, proofreader, has died",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-23",
+      "url": "https://padailypost.com/2026/12/23/elizabeth-herndon-midtown-fixture-proofreader-has-died/",
+      "topics": [
+        "Climate & Utilities",
+        "Arts & Culture"
+      ],
+      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Elizabeth Louise Herndon, a Midtown Palo Alto fixture who proofread the Daily Post, grew fruit for her neighbors and once refused to han"
+    },
     {
       "title": "Man who punched student at Caltrain station will be out of jail in 11 months",
       "source": "Palo Alto Daily Post",
@@ -6405,18 +6531,6 @@
         "Arts & Culture"
       ],
       "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer A new Palo Alto school board member wants to rename the Cubberley Community Center — reopening a debate from a decade ago. Board member "
-    },
-    {
-      "title": "Board members who opposed last school parcel tax propose a new idea",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-21",
-      "url": "https://padailypost.com/2026/12/21/board-members-who-opposed-last-school-parcel-tax-propose-a-new-idea/",
-      "topics": [
-        "Housing",
-        "Arts & Culture",
-        "Budget & Taxes"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Two former Palo Alto school board members who successfully opposed the district’s last parcel tax are willing to work with current board"
     },
     {
       "title": "Arwa Yemeni Coffee expands to downtown Redwood City",
