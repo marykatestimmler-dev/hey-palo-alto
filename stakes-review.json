@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T16:31:35.405Z",
+  "generatedAt": "2026-12-25T16:35:56.153Z",
   "mode": "live",
   "dryRun": false,
   "stats": {
     "items": 434,
-    "newLines": 3,
-    "kept": 338,
+    "newLines": 0,
+    "kept": 341,
     "rejectedByChecker": 5,
     "skippedOrFailedValidation": 88,
     "retired": 0,
@@ -93,8 +93,8 @@
     {
       "key": "recommendation to city council to accept the rwqcp biosolids facility plan update as part of the long range facilities plan update and adopt",
       "title": "Recommendation to City Council to Accept the RWQCP Biosolids Facility Plan Update as Part of the Long Range Facilities Plan Update and Adopt a Park Dedication Ordinance for a Portion of the Measure E Site; CEQA Status – Not a Project Title Updated, Late Packet Report Added, Staff Presentation",
-      "draft": "The Climate Action and Sustainability Committee reviews a biosolids facility plan update and park dedication ordinance.",
-      "verdict": "local validator: too long (119)"
+      "draft": "The Climate Action and Sustainability Committee reviews a biosolids facility plan and park dedication ordinance.",
+      "verdict": "local validator: too long (112)"
     },
     {
       "key": "approval of minutes from june 8 and june 15, 2026 meetings",
@@ -135,8 +135,8 @@
     {
       "key": "public hearing/quasi-judicial. 762 san antonio road [24pln‐00120]: request for approval of a major architectural review application to demol",
       "title": "PUBLIC HEARING/QUASI-JUDICIAL. 762 San Antonio Road [24PLN‐00120]: Request for Approval of a Major Architectural Review Application to Demolish Three Existing Commercial Buildings and Construct an Eight-Story Multi-Family Residential Building Containing 228 Rental Apartments. The Project is Proposed in Accordance with California Government Code Section 65589.5(d)(5) “Builders Remedy\". CEQA Status: An Addendum to the Previously Certified Environmental Impact Report for the Housing Incentive Program Expansion and 788 San Antonio Mixed Use Project (SCH # 2019090070) has Been Prepared. Zoning District: CS (AD); Service Commercial (Automobile Dealership). Public Comment, Staff Presentation, Applicant Presentation",
-      "draft": "The City Council reviews a proposal to demolish three buildings and construct an eight-story apartment building at 762 San Antonio Road.",
-      "verdict": "local validator: too long (136)"
+      "draft": "The City Council reviews a request to demolish three buildings and construct an eight-story residential building with 228 rental apartments at 762 San Antonio Road.",
+      "verdict": "local validator: too long (164)"
     },
     {
       "key": "draft architectural review board meeting minutes for july 16, 2026",
@@ -153,8 +153,8 @@
     {
       "key": "public letters",
       "title": "Public Letters",
-      "draft": "The Public Art Commission reviews public letters.",
-      "verdict": "checker rejected: GROUNDED violation: The headline states the Commission 'reviews' public letters, but the official item only identifies 'Public Letters' as an agenda item with no supporting text describing what action, review, or process occurs. The verb 'reviews' is interpretation not directly supported by the item text provided."
+      "draft": "SKIP",
+      "verdict": "model skipped"
     },
     {
       "key": "approval of minutes from august 10, 2026 meeting",
@@ -207,7 +207,7 @@
     {
       "key": "approval of response to civil grand jury report “vta‘s management and oversight of bart silicon valley phase ii”; ceqa status: not a project",
       "title": "Approval of Response to Civil Grand Jury Report “VTA‘s Management and Oversight of BART Silicon Valley Phase II”; CEQA Status: Not a Project",
-      "draft": "The City Council reviews a response to a Civil Grand Jury report on VTA's management of BART Silicon Valley Phase II.",
+      "draft": "The City Council reviews a response to a civil grand jury report on VTA's management of BART Silicon Valley Phase II.",
       "verdict": "local validator: too long (117)"
     },
     {
@@ -243,14 +243,14 @@
     {
       "key": "consideration of the human relations commission on (hrc) providing a recommendation to the city council to take a position on california sta",
       "title": "Consideration of the Human Relations Commission on (HRC) Providing a Recommendation to the City Council to Take a Position on California State Proposition 1, the Veterans and Affordable Housing Bond Act of 2026 – Action – 30 minutes",
-      "draft": "The Human Relations Commission considers whether to recommend a city position on a state veterans and housing bond measure.",
-      "verdict": "local validator: too long (123)"
+      "draft": "The Human Relations Commission considers whether to recommend the City Council take a position on a state veterans and housing bond measure.",
+      "verdict": "local validator: too long (140)"
     },
     {
       "key": "interview candidates for vacancies on the human relations commission (hrc) and planning and transportation commission (ptc); ceqa status - n",
       "title": "Interview Candidates for Vacancies on the Human Relations Commission (HRC) and Planning and Transportation Commission (PTC); CEQA Status - Not a Project At-Places Report Added",
-      "draft": "The City Council interviews candidates for vacancies on the Human Relations Commission and Planning and Transportation Commission.",
-      "verdict": "local validator: too long (130)"
+      "draft": "The City Council interviews candidates for openings on the Human Relations Commission and Planning and Transportation Commission.",
+      "verdict": "local validator: too long (129)"
     },
     {
       "key": "bryant street bike boulevard and lincoln avenue traffic calming project initial design concepts. ceqa status: exempt pursuant to ceqa guidel",
@@ -315,8 +315,8 @@
     {
       "key": "interview candidates for vacancies on the public art commission (pac) and stormwater management oversight committee (swmoc); ceqa status – n",
       "title": "Interview Candidates for Vacancies on the Public Art Commission (PAC) and Stormwater Management Oversight Committee (SWMOC); CEQA Status – Not a Project - Appointments",
-      "draft": "The City Council interviews candidates for vacancies on the Public Art Commission and Stormwater Management Oversight Committee.",
-      "verdict": "local validator: too long (128)"
+      "draft": "The City Council interviews candidates for openings on the Public Art Commission and Stormwater Management Oversight Committee.",
+      "verdict": "local validator: too long (127)"
     },
     {
       "key": "approval of minutes from april 13, 2026 – action needed (10 min)",
@@ -351,8 +351,8 @@
     {
       "key": "city of palo alto's energy risk management report for the second half of fiscal year 2026 (january 1, 2026 – june 30, 2026) ceqa status – no",
       "title": "City of Palo Alto's Energy Risk Management Report for the second half of Fiscal Year 2026 (January 1, 2026 – June 30, 2026) CEQA Status – Not a Project",
-      "draft": "The City Council reviews the city's energy risk management report for the first half of 2026.",
-      "verdict": "checker rejected: GROUNDED violation: The headline states 'first half of 2026' but the official agenda item specifies 'second half of Fiscal Year 2026 (January 1, 2026 – June 30, 2026)'. These are factually inconsistent."
+      "draft": "The City Council reviews Palo Alto's energy risk management report for the first half of 2026.",
+      "verdict": "checker rejected: GROUNDED violation: The headline states 'first half of 2026' but the official agenda item specifies 'second half of Fiscal Year 2026 (January 1, 2026 – June 30, 2026).' These are factually different time periods. The first half of a calendar year is January-June; the second half is July-December. The official item explicitly labels this as the second half of the fiscal year."
     },
     {
       "key": "approval of minutes from september 22, 2026",
@@ -363,7 +363,7 @@
     {
       "key": "public hearing / quasi-judicial. 51 encina avenue [26pln-00236]: recommendation on a zoning text amendment to palo alto municipal code secti",
       "title": "PUBLIC HEARING / QUASI-JUDICIAL. 51 Encina Avenue [26PLN-00236]: Recommendation on a Zoning Text Amendment to Palo Alto Municipal Code Section 18.18.080 (Transfer of Development Rights), and Section 18.16.060 (CS Development Standards) to Expand Floor Area Bonus and Transfer of Development Right Benefits for Category 1 and 2 Buildings on the City's Historic Inventory in the CS Zone District. CEQA Status: Exempt from CEQA per Section 15061(b)(3) (Common Sense Exemption). Staff Presentation 7:00 PM – 8:00 PM",
-      "draft": "The Planning & Transportation Commission reviews proposed changes to zoning rules for historic buildings in the Commercial Zone.",
+      "draft": "The Planning & Transportation Commission reviews proposed zoning changes for historic buildings in the Commercial/Shopping zone.",
       "verdict": "local validator: too long (128)"
     },
     {
@@ -381,7 +381,7 @@
     {
       "key": "informational report on dahl and park storage reservoir condition assessment and strategic rehabilitation",
       "title": "Informational Report on Dahl and Park Storage Reservoir Condition Assessment and Strategic Rehabilitation",
-      "draft": "The Utilities Advisory Commission reviews a condition assessment and rehabilitation strategy for Dahl and Park storage reservoirs.",
+      "draft": "The Utilities Advisory Commission reviews a condition assessment and rehabilitation strategy for Dahl and Park Storage Reservoirs.",
       "verdict": "local validator: too long (130)"
     },
     {
@@ -399,8 +399,8 @@
     {
       "key": "public hearing. recommendation to the city council on ordinances to replace temporary ordinances amending palo alto municipal code (pamc) ch",
       "title": "PUBLIC HEARING. Recommendation to the City Council on Ordinances to Replace Temporary Ordinances Amending Palo Alto Municipal Code (PAMC) Chapter 18.14.070 to Exclude Certain Historic Resource Sites and Transit-Oriented Development (TOD) Eligible Sites from Government Code Section 65912.157 and Authorizing Corresponding Zoning Map Updates. CEQA Status: Exempt Under Government Code Section 65912.160(c)(2). Staff Presentation 7:15 PM – 7:45 PM",
-      "draft": "The Planning & Transportation Commission reviews zoning changes for historic sites and transit-oriented development areas.",
-      "verdict": "local validator: too long (122)"
+      "draft": "The Planning & Transportation Commission reviews zoning changes for historic and transit-oriented development sites.",
+      "verdict": "local validator: too long (116)"
     },
     {
       "key": "approval of planning & transportation commission draft summary minutes of september 30, 2026",
@@ -447,14 +447,14 @@
     {
       "key": "approval of amendments to wastewater treatment agreements with: 1) stanford university, 2) east palo alto sanitary district, and 3) the citi",
       "title": "Approval of Amendments to Wastewater Treatment Agreements with: 1) Stanford University, 2) East Palo Alto Sanitary District, and 3) the Cities of Mountain View and Los Altos, and Amendment to the Fiscal Year 2027 Budget Appropriation in the Wastewater Treatment and Wastewater Collection Funds; CEQA Status – Not a Project",
-      "draft": "City Council reviews amendments to wastewater treatment agreements with Stanford, East Palo Alto, Mountain View, and Los Altos.",
-      "verdict": "local validator: too long (127)"
+      "draft": "The City Council reviews amendments to wastewater treatment agreements with Stanford, East Palo Alto, Mountain View, and Los Altos.",
+      "verdict": "local validator: too long (131)"
     },
     {
       "key": "recommendation to the city council on adoption of an ordinance adding new chapter 9.75 (fair chance in housing) to title 9 (public peace, mo",
       "title": "Recommendation to the City Council on Adoption of an Ordinance Adding New Chapter 9.75 (Fair Chance in Housing) to Title 9 (Public Peace, Morals, and Safety) of the Palo Alto Municipal Code (PAMC) to Limit the Use of Criminal History Information in Rental Housing Decisions. CEQA Status: Exempt Under CEQA Guidelines Section 15061(b)(3). Staff Presentation",
-      "draft": "The Policy & Services Committee reviews a proposed ordinance limiting use of criminal history in rental housing decisions.",
-      "verdict": "local validator: too long (122)"
+      "draft": "The Policy & Services Committee reviews a proposed ordinance limiting criminal history use in rental housing decisions.",
+      "verdict": "local validator: too long (119)"
     },
     {
       "key": "review draft 2026 comprehensive plan implementation annual progress report and draft 2023-2031 housing element annual progress report and re",
@@ -465,14 +465,14 @@
     {
       "key": "public hearing / quasi-judicial. 690 san antonio road [26pln-00211]: recommendation on applicant’s request for approval of a vesting tentati",
       "title": "PUBLIC HEARING / QUASI-JUDICIAL. 690 San Antonio Road [26PLN-00211]: Recommendation on Applicant’s Request for Approval of a Vesting Tentative Map to Subdivide a 3.30-Acre Parcel into Nine Residential Lots Consisting of 66 For-Sale Units and Five Common Area Lots for Private Roads, Alleys, and Open Space to Facilitate the Development Proposal under 26PLN-00212. The Applicant Is Proposing to Include 15% of Units at Below Market Rate and Utilizes State Density Bonus Provisions. CEQA Status: Exempt Pursuant to Assembly Bill 130 (Public Resources Code section 21080.66). Zoning District: PC-4843. Supplemental Report Added 6:45 PM – 7:45 PM",
-      "draft": "The Planning & Transportation Commission reviews a proposal to subdivide a 3.30-acre property into nine residential lots with 66 units.",
-      "verdict": "local validator: too long (135)"
+      "draft": "The Planning & Transportation Commission reviews a proposal to subdivide a 3.30-acre parcel into nine residential lots with 66 units.",
+      "verdict": "local validator: too long (133)"
     },
     {
       "key": "sustainability and climate action plan quarterly communications update; ceqa status – not a project. late packet report added, staff present",
       "title": "Sustainability and Climate Action Plan Quarterly Communications Update; CEQA Status – Not a Project. Late Packet Report Added, Staff Presentation",
-      "draft": "The Climate Action and Sustainability Committee reviews a quarterly update on the Sustainability and Climate Action Plan.",
-      "verdict": "local validator: too long (121)"
+      "draft": "The Climate Action and Sustainability Committee reviews a quarterly communications update on the sustainability and climate action plan.",
+      "verdict": "local validator: too long (136)"
     },
     {
       "key": "preliminary emissions reduction results from modeling of strategies for community-wide electrification for future city council consideration",
@@ -490,7 +490,7 @@
       "key": "approval of a resolution approving and authorizing the city manager to execute agreements with the california department of tax and fee admi",
       "title": "Approval of a Resolution Approving and Authorizing the City Manager to Execute Agreements with the California Department of Tax and Fee Administration for the Administration and Collection of the City's Transactions and Use Tax; CEQA Status – Not a Project.",
       "draft": "The City Council approves an agreement with the state to collect the city's sales tax.",
-      "verdict": "checker rejected: The headline states 'sales tax' but the official item specifies 'Transactions and Use Tax' — these are distinct tax types with different bases and applications. This is a material factual inaccuracy that fails the GROUNDED requirement."
+      "verdict": "checker rejected: The headline states 'sales tax' but the official item specifies 'Transactions and Use Tax' — these are distinct tax types. While related, using 'sales tax' as a substitute is an imprecise simplification that could mislead readers about which specific tax is involved. Additionally, 'approves an agreement with the state to collect' omits the key detail that the City Manager is being authorized to execute the agreements, which is a material procedural fact in the official item."
     },
     {
       "key": "status update on calendar year (cy) 2026 finance committee referrals. ceqa status – not a project.​",
@@ -513,8 +513,8 @@
     {
       "key": "public hearing / quasi-judicial. 250 hamilton avenue [26pln-00339]. request by at&t for review of a tier 2 small wireless facility (swf) to ",
       "title": "PUBLIC HEARING / QUASI-JUDICIAL. 250 Hamilton Avenue [26PLN-00339]. Request by AT&T for Review of a Tier 2 Small Wireless Facility (SWF) to Collocate a New Antenna, Remote Radio Units (RRUs), and Associated Equipment on an Existing City-Owned Streetlight Pole in the Public Right-of-Way (ROW) at the Intersection of Ramona Street and Forest Avenue. CEQA Status: Exempt Pursuant to California Environmental Quality Act (CEQA) Guidelines Section 15303 (Accessory/Small Structures). Zoning District: Not Applicable (Public ROW).",
-      "draft": "The Architectural Review Board reviews AT&T's request to place wireless equipment on a streetlight pole at Ramona and Forest.",
-      "verdict": "local validator: too long (125)"
+      "draft": "The Architectural Review Board reviews AT&T's request to add wireless equipment to a streetlight pole at Ramona Street and Forest Avenue.",
+      "verdict": "local validator: too long (137)"
     },
     {
       "key": "november 19. 2026 pac meeting minutes",
@@ -525,38 +525,26 @@
     {
       "key": "1. university avenue tunnel mural – staff recommends the approval of artist sorrel raino-tsui as the project artist for the upcoming murals ",
       "title": "1. University Avenue Tunnel Mural – Staff recommends the approval of artist Sorrel Raino-Tsui as the project artist for the upcoming murals in the pedestrian tunnels at University Avenue.",
-      "draft": "The Public Art Commission reviews artist selection for University Avenue tunnel murals.",
-      "verdict": "checker rejected: The headline states 'reviews artist selection' which suggests the selection process is ongoing or under review. The official item indicates staff has already made a recommendation for approval of a specific artist. The headline omits this key fact and mischaracterizes the nature of the agenda item as a general review rather than a specific approval decision."
+      "draft": "The Public Art Commission reviews the selection of an artist for University Avenue tunnel murals.",
+      "verdict": "checker rejected: The headline states 'reviews the selection' which implies the Commission is considering or evaluating the artist choice. However, the official item explicitly states staff 'recommends the approval,' indicating a specific proposed action rather than a general review process. This omission of the staff recommendation and approval action constitutes a material simplification that could mislead readers about what is being decided."
     },
     {
       "key": "code:art 2027 – staff update on the artist selection for the lytton plaza interactive artwork.",
       "title": "Code:ART 2027 – Staff update on the artist selection for the Lytton Plaza interactive artwork.",
       "draft": "The Public Art Commission reviews the artist selection for Lytton Plaza interactive artwork.",
-      "verdict": "checker rejected: The headline states 'reviews the artist selection' but the official item says 'Staff update on the artist selection.' These are materially different: a 'review' suggests deliberation and decision-making, while a 'staff update' is informational. The headline adds interpretive framing not present in the source text."
+      "verdict": "checker rejected: The word 'reviews' is not grounded in the official text. The official agenda item describes this as a 'Staff update,' not a review. A staff update is a one-way informational presentation, while 'reviews' suggests deliberation or evaluation by the Commission, which is interpretation beyond what the source text states."
     },
     {
       "key": "adoption of a resolution expressing appreciation for outstanding public service to julie lythcott-haims as councilmember",
       "title": "Adoption of a Resolution Expressing Appreciation for Outstanding Public Service to Julie Lythcott-Haims as Councilmember",
-      "draft": "The City Council considers a resolution expressing appreciation for Julie Lythcott-Haims's service as Councilmember.",
+      "draft": "The City Council considers a resolution expressing appreciation for Julie Lythcott-Haims's service as councilmember.",
       "verdict": "local validator: too long (116)"
     },
     {
       "key": "adoption of a resolution expressing appreciation for outstanding public service to vicki veenker as 2026 mayor",
       "title": "Adoption of a Resolution Expressing Appreciation for Outstanding Public Service to Vicki Veenker as 2026 Mayor",
-      "draft": "The City Council considers a resolution expressing appreciation for Vicki Veenker's public service as 2026 Mayor.",
-      "verdict": "local validator: too long (113)"
-    },
-    {
-      "key": "election of the 2027 mayor",
-      "title": "Election of the 2027 Mayor",
-      "draft": "The City Council elects the mayor for 2027.",
-      "verdict": "PASSED — will display"
-    },
-    {
-      "key": "election of the 2027 vice mayor",
-      "title": "Election of the 2027 Vice Mayor",
-      "draft": "The City Council elects the 2027 Vice Mayor.",
-      "verdict": "PASSED — will display"
+      "draft": "The City Council considers a resolution honoring Vicki Veenker's service as 2026 Mayor.",
+      "verdict": "checker rejected: The headline states the resolution is 'honoring Vicki Veenker's service as 2026 Mayor,' but the official item describes it as 'Expressing Appreciation for Outstanding Public Service.' The headline's use of 'honoring' and 'service as 2026 Mayor' adds interpretive framing not explicitly stated in the official text. The official item emphasizes 'appreciation for outstanding public service' (a qualitative judgment), whereas a strictly grounded headline should neutrally describe the action: considering/adopting a resolution expressing appreciation for her service. The word 'honoring' carries celebratory connotation beyond what 'expressing appreciation' minimally conveys."
     },
     {
       "key": "approval of the minutes of the utilities advisory commission meeting held on november 4, 2026",
@@ -567,14 +555,8 @@
     {
       "key": "draft 2027 utilities legislative policy guidelines and update on 2026 state and federal legislative and regulatory activity (action: 6:30pm ",
       "title": "Draft 2027 Utilities Legislative Policy Guidelines and Update on 2026 State and Federal Legislative and Regulatory Activity (ACTION: 6:30PM – 6:45PM) Staff Presentation",
-      "draft": "The Utilities Advisory Commission reviews draft 2027 legislative policy guidelines and state and federal activity updates.",
-      "verdict": "local validator: too long (122)"
-    },
-    {
-      "key": "discussion of modeling results for the gas utility transition study; ceqa status - not a project (discussion: 6:45pm – 7:30pm) staff present",
-      "title": "Discussion of Modeling Results for the Gas Utility Transition Study; CEQA Status - Not a Project (DISCUSSION: 6:45PM – 7:30PM) Staff Presentation",
-      "draft": "The Utilities Advisory Commission reviews modeling results for the gas utility transition study.",
-      "verdict": "PASSED — will display"
+      "draft": "The Utilities Advisory Commission reviews draft 2027 legislative policy guidelines and updates on state and federal activity.",
+      "verdict": "local validator: too long (125)"
     },
     {
       "key": "palo alto fiber enterprise business plan framework and fiber performance metrics (discussion: 7:30pm – 8:15pm) staff presentation",
@@ -585,8 +567,8 @@
     {
       "key": "discussion of the city council-adopted ordinance amending section 2.30.360 (exemptions from competitive solicitation requirements) of the pa",
       "title": "Discussion of the City Council-Adopted Ordinance Amending Section 2.30.360 (Exemptions from Competitive Solicitation Requirements) of the Palo Alto Municipal Code to Establish a Limited Competitive Solicitation Exemption for Certain Wholesale Utility Commodity and Services Contracts. CEQA – Not a Project (DISCUSSION: 8:15PM – 8:45PM) Staff Presentation",
-      "draft": "The Utilities Advisory Commission reviews a city council ordinance about exemptions for utility contract bidding requirements.",
-      "verdict": "local validator: too long (126)"
+      "draft": "The Utilities Advisory Commission reviews a city ordinance about competitive bidding rules for utility contracts.",
+      "verdict": "local validator: too long (113)"
     }
   ]
 }

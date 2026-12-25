@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T16:30:00.276Z",
+  "generatedAt": "2026-12-25T16:34:35.088Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-24",
-    "to": "2027-06-24"
+    "from": "2026-06-25",
+    "to": "2027-06-25"
   },
   "bodies": [
     {
@@ -104,18 +104,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 2800,
-      "body": "City Schools Liaison Committee",
-      "bodySlug": "city-schools-liaison-committee",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "City Schools Liaison Committee Regular Meeting - CANCELED",
-      "date": "2026-06-25",
-      "startTime": "19:00",
-      "videoId": null,
-      "agendaUrl": null,
-      "items": []
-    },
     {
       "id": 3102,
       "body": "Planning and Development Services Director's Hearing",
