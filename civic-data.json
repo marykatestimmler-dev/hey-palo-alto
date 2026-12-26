@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T16:34:35.088Z",
+  "generatedAt": "2026-12-26T15:41:47.650Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-25",
-    "to": "2027-06-25"
+    "from": "2026-06-26",
+    "to": "2027-06-26"
   },
   "bodies": [
     {
@@ -6456,6 +6456,37 @@
   ],
   "news": [
     {
+      "title": "Caltrain commuter says he was the target of anti-Asian harassment",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-26",
+      "url": "https://padailypost.com/2026/12/25/caltrain-commuter-says-he-was-the-target-of-anti-asian-harassment/",
+      "topics": [
+        "Transportation"
+      ],
+      "summary": "A commuter said he was the target of anti-Asian remarks and was kicked and shoved by a woman on a Caltrain, according to NBC Bay Area. The passenger, Oliver Shao [...]"
+    },
+    {
+      "title": "Gas station robbery turns into a three-hour standoff",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-26",
+      "url": "https://padailypost.com/2026/12/25/gas-station-robbery-turns-into-a-three-hour-standoff/",
+      "topics": [
+        "Climate & Utilities",
+        "Crime, Policing, and Public Safety"
+      ],
+      "summary": "San Mateo police arrested a man on Christmas Eve after an armed robbery at a gas station ended with a three-hour standoff. About 10 p.m. on Thursday, San Mateo police [...]"
+    },
+    {
+      "title": "Congress passes bill that gives East Palo Alto $37 million to improve water system",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-25",
+      "url": "https://padailypost.com/2026/12/25/congress-passes-bill-that-gives-east-palo-alto-37-million-to-improve-water-system/",
+      "topics": [
+        "Climate & Utilities"
+      ],
+      "summary": "BY NORAH SHEPPARD-HUTCHINSDaily Post Staff Writer The House and Senate have approved a bill that would give East Palo Alto $37 million to improve its water pipes and storm drains, "
+    },
+    {
       "title": "Elizabeth Herndon, Midtown fixture, proofreader, has died",
       "source": "Palo Alto Daily Post",
       "date": "2026-12-23",
@@ -6465,18 +6496,6 @@
         "Arts & Culture"
       ],
       "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Elizabeth Louise Herndon, a Midtown Palo Alto fixture who proofread the Daily Post, grew fruit for her neighbors and once refused to han"
-    },
-    {
-      "title": "Man who punched student at Caltrain station will be out of jail in 11 months",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-23",
-      "url": "https://padailypost.com/2026/12/23/man-who-punched-student-at-caltrain-station-will-be-out-of-jail-in-11-months/",
-      "topics": [
-        "Transportation",
-        "Arts & Culture",
-        "Downtown & Business"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer A man who threw a hospital gown over a high schooler s head and then punched him in the eye at the downtown Palo Alto [...]"
     },
     {
       "title": "Palo Alto mayor urges Treasury review of Menlo Park skyscraper project and its Russian backer",
@@ -6490,16 +6509,6 @@
       "summary": "Palo Alto Mayor Vicki Veenker asked the U.S. Treasury for an immediate review of the funding behind 80 Willow Road, the towering Menlo Park high-rise development that borders Palo "
     },
     {
-      "title": "Palo Alto mayor sends letter to Treasury Secretary",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-22",
-      "url": "https://padailypost.com/2026/12/21/palo-alto-mayor-sends-letter-to-treasury-secretary/",
-      "topics": [
-        "Arts & Culture"
-      ],
-      "summary": "Read the letter. BY BRADEN CARTWRIGHTDaily Post Staff Writer Palo Alto’s mayor has sent a letter to the U.S. Department of Treasury calling for a federal investigation into the Rus"
-    },
-    {
       "title": "Asian convenience store Liliko to open in downtown Menlo Park",
       "source": "Palo Alto Online",
       "date": "2026-12-21",
@@ -6509,16 +6518,6 @@
         "Downtown & Business"
       ],
       "summary": "From ready-to-eat onigiri to packaged Buldak noodles, a new Asian convenience store aims to offer a Japanese 7-Eleven experience to downtown Menlo Park. The post Asian convenience "
-    },
-    {
-      "title": "New school board member wants to change the name of Cubberley",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-21",
-      "url": "https://padailypost.com/2026/12/21/new-school-board-member-wants-to-change-the-name-of-cubberley/",
-      "topics": [
-        "Arts & Culture"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer A new Palo Alto school board member wants to rename the Cubberley Community Center — reopening a debate from a decade ago. Board member "
     },
     {
       "title": "Arwa Yemeni Coffee expands to downtown Redwood City",
