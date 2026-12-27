@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T15:41:47.650Z",
+  "generatedAt": "2026-12-27T16:09:29.322Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-26",
-    "to": "2027-06-26"
+    "from": "2026-06-27",
+    "to": "2027-06-27"
   },
   "bodies": [
     {
