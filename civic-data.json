@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T20:00:37.850Z",
+  "generatedAt": "2026-12-29T17:15:06.777Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-28",
-    "to": "2027-06-28"
+    "from": "2026-06-29",
+    "to": "2027-06-29"
   },
   "bodies": [
     {
@@ -104,28 +104,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 3102,
-      "body": "Planning and Development Services Director's Hearing",
-      "bodySlug": "planning-and-development-services-director-s-hearing",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Planning and Development Services Director's Hearing",
-      "date": "2026-06-29",
-      "startTime": "13:00",
-      "videoId": null,
-      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=20512",
-      "items": [
-        {
-          "num": "1",
-          "title": "PUBLIC HEARING / QUASI‐JUDICIAL. 2468 South Court [25PLN‐00224]: Request for Director’s Review of a Tentative Approval of an Individual Review Application to Allow Deconstruction of an Existing Single-Story Residence and a Detached Garage and to Allow the Construction of a New 2,481-Square-Foot Two-Story Single-Family Residence with a 1,512-Square-Foot Basement. An Attached JADU is also Shown for Reference but is Only Subject to Ministerial Building Permit Review. CEQA Status: Exempt from the Provisions of CEQA in Accordance with CEQA Guidelines Section 15303. Zoning District: R-1 (Single-Family Residential). Staff Presentation",
-          "topics": [
-            "Housing"
-          ],
-          "schedTime": null,
-          "elapsedSec": null
-        }
-      ]
-    },
     {
       "id": 3077,
       "body": "Utilities Advisory Commission",
@@ -6547,17 +6525,6 @@
         "Climate & Utilities"
       ],
       "summary": "BY NORAH SHEPPARD-HUTCHINSDaily Post Staff Writer The House and Senate have approved a bill that would give East Palo Alto $37 million to improve its water pipes and storm drains, "
-    },
-    {
-      "title": "Elizabeth Herndon, Midtown fixture, proofreader, has died",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-23",
-      "url": "https://padailypost.com/2026/12/23/elizabeth-herndon-midtown-fixture-proofreader-has-died/",
-      "topics": [
-        "Climate & Utilities",
-        "Arts & Culture"
-      ],
-      "summary": "BY BRADEN CARTWRIGHTDaily Post Staff Writer Elizabeth Louise Herndon, a Midtown Palo Alto fixture who proofread the Daily Post, grew fruit for her neighbors and once refused to han"
     },
     {
       "title": "Palo Alto mayor urges Treasury review of Menlo Park skyscraper project and its Russian backer",
