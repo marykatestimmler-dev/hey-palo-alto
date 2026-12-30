@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T17:15:06.777Z",
+  "generatedAt": "2026-12-30T16:59:50.340Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-29",
-    "to": "2027-06-29"
+    "from": "2026-06-30",
+    "to": "2027-06-30"
   },
   "bodies": [
     {
@@ -6484,6 +6484,37 @@
   ],
   "news": [
     {
+      "title": "Skyscraper project doesn’t pencil out, says Menlo Park report",
+      "source": "Palo Alto Online",
+      "date": "2026-12-29",
+      "url": "https://www.paloaltoonline.com/land-use/2026/12/29/skyscraper-project-doesnt-pencil-out-says-menlo-park-report/",
+      "topics": [
+        "Parks & Open Space"
+      ],
+      "summary": "As the controversial high-rise development at Menlo Park’s old Sunset magazine campus moves through a truncated approval process, a key question remains: How would the project fare"
+    },
+    {
+      "title": "This new Los Altos restaurant is designed by AI",
+      "source": "Palo Alto Online",
+      "date": "2026-12-29",
+      "url": "https://www.paloaltoonline.com/los-altos/2026/12/29/this-new-los-altos-restaurant-is-designed-by-ai/",
+      "topics": [
+        "Climate & Utilities",
+        "Downtown & Business"
+      ],
+      "summary": "A new upscale Vietnamese restaurant has opened its doors in downtown Los Altos – and its interior design is entirely curated by ChatGPT, chef-owner Jade Luong said. The post This n"
+    },
+    {
+      "title": "Volvo dealership to close showroom, service department to remain",
+      "source": "Palo Alto Daily Post",
+      "date": "2026-12-29",
+      "url": "https://padailypost.com/2026/12/28/volvo-dealership-to-close-this-week/",
+      "topics": [
+        "Arts & Culture"
+      ],
+      "summary": "A Volvo dealership in Palo Alto is closing down its showroom for new cars, the general manager announced in an email to customers. Volvo has been at 4190 El Camino [...]"
+    },
+    {
       "title": "Palo Alto persists despite state, feds leaving city’s hands tied | Year in review",
       "source": "Palo Alto Online",
       "date": "2026-12-27",
@@ -6697,18 +6728,6 @@
         "Downtown & Business"
       ],
       "summary": "Palo Alto leaders unanimously approved a fully affordable housing project on Monday night that would allow 72 housing units to rise from the downtown parking lot at the corner of L"
-    },
-    {
-      "title": "Opinion: There are ways to increase affordable housing here",
-      "source": "Palo Alto Online",
-      "date": "2026-11-27",
-      "url": "https://www.paloaltoonline.com/guest-opinion/2026/11/27/opinion-there-are-ways-to-increase-affordable-housing-here/",
-      "topics": [
-        "Housing",
-        "Climate & Utilities",
-        "Budget & Taxes"
-      ],
-      "summary": "Most residents support increasing the supply of affordable housing to low- and moderate-income residents. But finding funding and sites has proved challenging. Here are four ways t"
     },
     {
       "title": "NASA eyes Moffett Field as site for massive data center",
