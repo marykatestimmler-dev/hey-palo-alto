@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T16:59:50.340Z",
+  "generatedAt": "2026-12-31T17:10:58.481Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-06-30",
-    "to": "2027-06-30"
+    "from": "2026-07-01",
+    "to": "2027-07-01"
   },
   "bodies": [
     {
@@ -104,18 +104,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 3077,
-      "body": "Utilities Advisory Commission",
-      "bodySlug": "utilities-advisory-commission",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Utilities Advisory Commission Regular Meeting - CANCELED",
-      "date": "2026-07-01",
-      "startTime": "18:00",
-      "videoId": null,
-      "agendaUrl": null,
-      "items": []
-    },
     {
       "id": 3053,
       "body": "Architectural Review Board",
@@ -6480,6 +6468,154 @@
           "elapsedSec": null
         }
       ]
+    },
+    {
+      "id": 3186,
+      "body": "City Council",
+      "bodySlug": "city-council",
+      "bodyEmail": "city.council@PaloAlto.gov",
+      "title": "City Council Regular Meeting ",
+      "date": "2027-01-11",
+      "startTime": "17:30",
+      "videoId": null,
+      "agendaUrl": "https://cityofpaloalto.primegov.com/Portal/Meeting?meetingTemplateId=21044",
+      "items": [
+        {
+          "num": "1",
+          "title": "Update on 2000 Geng Road Safe Parking Program Operations, Utilization, Throughput, and Outcomes —FY 2026 Q4",
+          "topics": [
+            "Transportation",
+            "Parks & Open Space"
+          ],
+          "schedTime": "6:10 PM",
+          "elapsedSec": 2400
+        },
+        {
+          "num": "2",
+          "title": "Presentation of the 2026 Community Survey Results. CEQA Status – Not a project.",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "7:10 PM",
+          "elapsedSec": 6000
+        },
+        {
+          "num": "3",
+          "title": "Approval of Minutes from December 7 and December 14, 2026 Meetings",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "8:10 PM",
+          "elapsedSec": 9600
+        },
+        {
+          "num": "4",
+          "title": "Adoption of a Resolution Endorsing the Santa Clara County Community Plan to End Homelessness 2026-2030; CEQA status – not a project.",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "8:10 PM",
+          "elapsedSec": 9600
+        },
+        {
+          "num": "5",
+          "title": "Adoption of a Resolution Defining “Low-Income” Individual for Palo Alto’s Low Carbon Fuel Standards Program to Include Individuals Eligible for Palo Alto‘s Rate Assistance Program Based on Financial Need. CEQA Status - Not a Project.",
+          "topics": [
+            "Climate & Utilities",
+            "Budget & Taxes"
+          ],
+          "schedTime": "8:10 PM",
+          "elapsedSec": 9600
+        },
+        {
+          "num": "6",
+          "title": "Approval of a Fiscal Year 2027 Budget Amendment in the Vehicle Replacement and Maintenance Fund to increase the Emergency Repair and Replacement Capital Improvement Program Project (VR-15001) by $200,000; CEQA Status - Not a Project",
+          "topics": [
+            "Crime, Policing, and Public Safety",
+            "Budget & Taxes"
+          ],
+          "schedTime": "8:10 PM",
+          "elapsedSec": 9600
+        },
+        {
+          "num": "7",
+          "title": "Approval of Task Order Construction Contract Number C27199386 with Penhall Company in an Amount Not to Exceed $400,000 Annually and $2,000,000 Total for On-Call Saw Cutting Pavement and Core Drilling Services for a Period of Five Years. CEQA Status: Not a Project.",
+          "topics": [
+            "Budget & Taxes"
+          ],
+          "schedTime": "8:10 PM",
+          "elapsedSec": 9600
+        },
+        {
+          "num": "8",
+          "title": "Approval of Contract No. C27198480 with Kitchell/CEM, Inc. in an Amount Not to Exceed $2,019,170 for Construction Management Services and Amendment No. 2 to Contract No. C25193007 with Watry Design, Inc., for $300,500 in Additional Services, in an Amount Not to Exceed $2,704,092 for the Capital Improvement Program Downtown Parking Garage Project (PE-15007); and Approval of FY 2027 Budget Amendments in the Capital Improvement and Fiber Optic Funds; CEQA Status – Environmental Impact Report for the Downtown Parking Garage (Resolution No. 9818). An Addendum to the Previously Certified Environmental Impact Report (SCH# 2017052040) has Been Prepared in Accordance with CEQA Guidelines Section 15164",
+          "topics": [
+            "Transportation",
+            "Parks & Open Space",
+            "Budget & Taxes",
+            "Downtown & Business"
+          ],
+          "schedTime": "8:10 PM",
+          "elapsedSec": 9600
+        },
+        {
+          "num": "9",
+          "title": "FIRST READ: Adoption of a Park Improvement Ordinance for the Arastradero Creek Stabilization and Utility Line Relocation and Repair Project and Adoption of a Resolution Adopting the California Environmental Quality Act (CEQA) Initial Study/Mitigated Negative Declaration (IS/MND).",
+          "topics": [
+            "Climate & Utilities",
+            "Parks & Open Space"
+          ],
+          "schedTime": "8:10 PM",
+          "elapsedSec": 9600
+        },
+        {
+          "num": "10",
+          "title": "SECOND READING: Ordinance of the Council of the City of Palo Alto Amending PAMC Section 9.05.050 (Entertainment Zone Locations) to Establish an Entertainment Zone on a Portion of Ramona Street [FIRST READING: November 16, 20266; PASSED: 6-0, Lu recused]",
+          "topics": [
+            "Transportation",
+            "Parks & Open Space"
+          ],
+          "schedTime": "8:10 PM",
+          "elapsedSec": 9600
+        },
+        {
+          "num": "11",
+          "title": "SECOND READING: Ordinance of the Council of the City of Palo Alto Amending Section 18.08.040 of the Palo Alto Municipal Code (The Zoning Map) to Change the Zoning District Boundaries of 470 Olive Avenue from NV-R1(TOD) to NV-MXM(TOD) [FIRST READING: November 16, 2026; PASSED: 6-0 Lu recused]",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "8:10 PM",
+          "elapsedSec": 9600
+        },
+        {
+          "num": "12",
+          "title": "Policy & Services Committee Recommendation to Adopt the 2027 State and Federal State Legislative Guidelines and 2027 Utility Policy Guidelines, and Receive an Update on State Legislative Advocacy; CEQA Status – Not a Project",
+          "topics": [
+            "Climate & Utilities"
+          ],
+          "schedTime": "8:40 PM",
+          "elapsedSec": 11400
+        },
+        {
+          "num": "13",
+          "title": "Review and Approve the Community Services Department 2027 Recreation Special Events Calendar; CEQA status – categorically exempt.",
+          "topics": [
+            "Parks & Open Space",
+            "Arts & Culture"
+          ],
+          "schedTime": "8:15 PM",
+          "elapsedSec": 9900
+        },
+        {
+          "num": "A",
+          "title": "Monthly Investment Report - November 2026 (Unaudited)",
+          "topics": [
+            "Other"
+          ],
+          "schedTime": "8:15 PM",
+          "elapsedSec": 9900
+        }
+      ]
     }
   ],
   "news": [
@@ -6546,16 +6682,6 @@
         "Crime, Policing, and Public Safety"
       ],
       "summary": "San Mateo police arrested a man on Christmas Eve after an armed robbery at a gas station ended with a three-hour standoff. About 10 p.m. on Thursday, San Mateo police [...]"
-    },
-    {
-      "title": "Congress passes bill that gives East Palo Alto $37 million to improve water system",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-25",
-      "url": "https://padailypost.com/2026/12/25/congress-passes-bill-that-gives-east-palo-alto-37-million-to-improve-water-system/",
-      "topics": [
-        "Climate & Utilities"
-      ],
-      "summary": "BY NORAH SHEPPARD-HUTCHINSDaily Post Staff Writer The House and Senate have approved a bill that would give East Palo Alto $37 million to improve its water pipes and storm drains, "
     },
     {
       "title": "Palo Alto mayor urges Treasury review of Menlo Park skyscraper project and its Russian backer",
