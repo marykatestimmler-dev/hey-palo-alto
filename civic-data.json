@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T17:22:58.004Z",
+  "generatedAt": "2027-01-02T16:15:43.631Z",
   "source": "City of Palo Alto PrimeGov portal",
   "portalBase": "https://cityofpaloalto.primegov.com",
   "window": {
-    "from": "2026-07-01",
-    "to": "2027-07-01"
+    "from": "2026-07-02",
+    "to": "2027-07-02"
   },
   "bodies": [
     {
@@ -104,18 +104,6 @@
     }
   ],
   "meetings": [
-    {
-      "id": 3053,
-      "body": "Architectural Review Board",
-      "bodySlug": "architectural-review-board",
-      "bodyEmail": "city.clerk@PaloAlto.gov",
-      "title": "Architectural Review Board Regular Meeting - CANCELED",
-      "date": "2026-07-02",
-      "startTime": "08:30",
-      "videoId": null,
-      "agendaUrl": null,
-      "items": []
-    },
     {
       "id": 3075,
       "body": "Planning & Transportation Commission",
@@ -6648,7 +6636,7 @@
       "topics": [
         "Arts & Culture"
       ],
-      "summary": "A Volvo dealership in Palo Alto is closing down its showroom for new cars, the general manager announced in an email to customers. Volvo has been at 4190 El Camino [...]"
+      "summary": "One of the Post s competitors has plagiarized this story. Here s the original story. If you want original reporting without all the begging by a news organization for money, pick u"
     },
     {
       "title": "Palo Alto persists despite state, feds leaving city’s hands tied | Year in review",
@@ -6671,17 +6659,6 @@
         "Transportation"
       ],
       "summary": "A commuter said he was the target of anti-Asian remarks and was kicked and shoved by a woman on a Caltrain, according to NBC Bay Area. The passenger, Oliver Shao [...]"
-    },
-    {
-      "title": "Gas station robbery turns into a three-hour standoff",
-      "source": "Palo Alto Daily Post",
-      "date": "2026-12-26",
-      "url": "https://padailypost.com/2026/12/25/gas-station-robbery-turns-into-a-three-hour-standoff/",
-      "topics": [
-        "Climate & Utilities",
-        "Crime, Policing, and Public Safety"
-      ],
-      "summary": "San Mateo police arrested a man on Christmas Eve after an armed robbery at a gas station ended with a three-hour standoff. About 10 p.m. on Thursday, San Mateo police [...]"
     },
     {
       "title": "Palo Alto mayor urges Treasury review of Menlo Park skyscraper project and its Russian backer",
